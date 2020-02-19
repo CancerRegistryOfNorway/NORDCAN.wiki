@@ -37,7 +37,7 @@ YYYY_MM_DD: file version numbering
 
 Filename example: **NO_2018_LIFETABLE_2020_02_07.CSV**
 
-**Variable naming: **        
+**Variable naming:**        
 | Variable name  | Variable label/explanation |
 | ------------- | ------------- |
 | _year | “calender year”  |
