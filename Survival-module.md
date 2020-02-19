@@ -49,8 +49,7 @@ Data Sorted by: _year  sex  _age
 
 Observations uniquely identified by combinations of variables: _year sex  _age
 
-Example records for Norway:
-
-2018;0;0;.997833
-2018;0;1;.999895
+Example records for Norway:  
+2018;0;0;.997833  
+2018;0;1;.999895  
 2018;0;2;.999966
