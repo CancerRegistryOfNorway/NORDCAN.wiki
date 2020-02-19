@@ -1,7 +1,7 @@
 # Survival module
 
 ## Method
-28 January Plan A:  Age-standardised Ederer II (E2std), using Stata strs
+28 January Plan A:  Age-standardised Ederer II (E2std), using Stata strs  
 28 January Plan B:  Pohar-Perme with Brenner individual weights (PP_iw), using Stata stnet
 
 Following the Oslo meeting, Bjarte Aagnes have consulted with Paul Lambert, Therese Andersson and Mark Rutherford  from the SURVMARK group about choice of methods.
