@@ -20,36 +20,3 @@ Pohar Perme M, Esteve J, Rachet B. Analysing population-based cancer survival - 
 Progress in cancer survival, mortality, and incidence in seven high-income countries 1995–2014 (ICBP SURVMARK-2): a population-based study. Lancet Oncol 2019; 20: 1493–505 
 https://www.thelancet.com/action/showPdf?pii=S1470-2045%2819%2930456-5 
 
-## To prepare in each country
-
-A national population life table containing the conditional probability of SURVIVING the next year for each combination of values of the demographic variables; age, year and sex.
-
-This can be obtained, or calculated, using data from national official statistics for each country. Alternatively, downloaded from a general source like the Human Mortality Database https://www.mortality.org/
-
-### Format of file
-The format of the file should be semi-colon separated text file (.csv) using UTF-8 encoding.
-Years to include: 1968–2018 (may include 2019/2020 if available)
-Filename convention: AA_2018_LIFETABLE_YYYY_MM_DD.CSV
-
-AA: Two letter country code (ISO 3166-1 alpha-2 codes)
-2018: “index year” / last year of NORDCAN incidence data
-YYYY_MM_DD: file version numbering
-
-Filename example: **NO_2018_LIFETABLE_2020_02_07.CSV**
-
-**Variable naming:**        
-| Variable name  | Variable label/explanation |
-| ------------- | ------------- |
-| _year | “calender year”  |
-| sex  | “1-males or 0-females” |
-| _age | "age (years)" |
-| prob | “conditional probability for surviving one year” |
-
-Data Sorted by: _year  sex  _age
-
-Observations uniquely identified by combinations of variables: _year sex  _age
-
-Example records for Norway:  
-2018;0;0;.997833  
-2018;0;1;.999895  
-2018;0;2;.999966
