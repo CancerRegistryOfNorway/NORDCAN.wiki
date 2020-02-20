@@ -6,7 +6,7 @@ The end result of the incidence module should look like this:
 ![country_incidence_cases](https://github.com/CancerRegistryOfNorway/NORDCAN/blob/master/images/country_incidence_cases.png)
 
 ## Key to understand end result
-| ﻿"Variable name" | Description | How |
+| ﻿Variable name | Description | How |
 |-------------------|---------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | per | first year of 5-year period | Last year of follow up is the last year of the last 5-year period. First year of each period could be calculated from that, or given manually in the program each time |
 | sex | sex of patients | Use values from variable sex from Incidence-file |
