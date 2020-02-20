@@ -1,1 +1,0 @@
-# Call for data - Survival file (life table)
