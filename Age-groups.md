@@ -1,4 +1,4 @@
-# Specification of age groups used in NORDCAN
+# Age groups used in NORDCAN
 
 ## Incidence/mortality/prevalence
 | ﻿Age group value | Age group description |
