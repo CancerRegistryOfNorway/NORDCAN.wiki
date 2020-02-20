@@ -1,7 +1,7 @@
 # Age groups used in NORDCAN
 
 ## Incidence/mortality/prevalence
-| ﻿Age group value | Age group description |
+| ﻿**Age group value** | **Age group description** |
 |-------------------|-----------------------|
 | 01                | 00-04                 |
 | 02                | 05-09                 |
@@ -27,7 +27,7 @@
 
 ## Survival
 ### Bone, Hodgkin and testis
-| ﻿Age group value | Age group description |
+| ﻿**Age group value **| **Age group description** |
 |-------------------|-----------------------|
 | 0                 | 0-89                  |
 | 1                 | 0-29                  |
@@ -37,7 +37,7 @@
 | 5                 | 70-89                 |
 
 ### All other sites (than those above)
-| ﻿Age group value | Age group description |
+| **﻿Age group value** | **Age group description** |
 |-------------------|-----------------------|
 | 0                 | 0-89                  |
 | 1                 | 0-29                  |
@@ -47,7 +47,7 @@
 | 5                 | 80-89                 |
 
 ### All sites
-| ﻿Age group value | Age group description |
+| **﻿Age group value** | **Age group description** |
 |-------------------|-----------------------|
 | 0                 | 0-89                  |
 | 1                 | 0-29                  |
