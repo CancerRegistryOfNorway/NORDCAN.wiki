@@ -3,7 +3,8 @@
 The purpose of the mortality module is to use the file from the mortality module to make aggregated data about number of deaths per year for each combination of region/country, sex, entity and 5-year age group. 
 
 ## End result
-The end result of the mortality module should look like this:  
+The end result of the mortality module should look like this: 
+ 
 ![](https://github.com/CancerRegistryOfNorway/NORDCAN/blob/master/images/country_mortality_cases.png)
 
 ## Key to understand end result
