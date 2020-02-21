@@ -1,1 +1,2 @@
 # Call for data - Incidence file
+The incidence call for data is the main cancer case file, and is used for both incidence, prevalence and survival. The call for data is made to be as similar as possible to the ENCR/JRC call for data. This is to make it easier to deliver data for both ANCR-projects and ENCR-projects. 
