@@ -1,6 +1,6 @@
 # Regions used in NORDCAN
 
-| **﻿Value** | **Description **        |
+| **﻿Value** | **Description**        |
 |-------|---------------------|
 | **10**    | **Denmark**             |
 | 11    | North Jutland       |
