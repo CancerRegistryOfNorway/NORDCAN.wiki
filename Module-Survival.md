@@ -23,7 +23,7 @@ https://www.thelancet.com/action/showPdf?pii=S1470-2045%2819%2930456-5
 ## End result
 The end result of the survival module should look like this: 
 
-![](https://github.com/CancerRegistryOfNorway/NORDCAN/blob/master/images/country_quality_survival.png)
+![](https://github.com/CancerRegistryOfNorway/NORDCAN/blob/master/images/country_RS_file.png)
 
 ## Key to understand end result
 | **Variable name** | **Description**                                                                                                                                                  | **How**                                                        |
