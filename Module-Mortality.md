@@ -1,4 +1,4 @@
-# Mortality module
+# Functionality of the mortality module
 
 The purpose of the mortality module is to use the file from the mortality module to make aggregated data about number of deaths per year for each combination of region/country, sex, entity and 5-year age group. 
 
