@@ -1,6 +1,8 @@
 # Quality of incidence, mortality and prevalence module
 
-The purpose of the IMP quality module is to use the file from the Preprocess Enrichment-module to make aggregated data for predefined quality measurements for incidence, mortality and prevalence. 
+The purpose of the IMP quality module is to use the file from the Preprocess Enrichment-module to make aggregated data for predefined quality measurements for incidence, mortality and prevalence.   
+
+This file should only be made for the whole country. Not for the different regions. 
 
 ## End result
 The end result of the IMP quality module should look like this: 
