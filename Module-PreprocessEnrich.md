@@ -21,6 +21,7 @@ Filename example: NO_2018_INCIDENCE_2020_02_23_13:10.CSV
 | YoB 	| Year of birth 	| F4 	| Yes 	| > 1842 and < current year 	| Created by R-program from Date_of_Birth 	|
 | MoI 	| Month of incidence 	| F2 	| No 	| 1 to 12<br>Unknown = '7' 	| Created by R-program from Date_of_Incidence 	|
 | YoI 	| Year of incidence 	| F4 	| Yes 	| > 1941 and < current year 	| Created by R-program from Date_of_Incidence 	|
+| MoF 	| Month of last known vital status 	| F4 	| Yes 	| 1 to 12<br>Unknown = '7' 	| Created by R-program from End_of_FollowUp 	|
 | YoF 	| Year of last known vital status 	| F4 	| Yes 	| > 1941 and < current year 	| Created by R-program from End_of_FollowUp 	|
 | Surv_time 	| Duration of survival in days 	| F4 	| Yes 	| > 0 	| Created by R-program from Date_of_Incidence and End_of_Followup<br>If Autopsy = 1 then Surv_time = 0 	|
 | ICD10 	| ICD10-code for each case 	| F4 	| Yes 	|  	| Created by IARCcrgCheckTool 	|
