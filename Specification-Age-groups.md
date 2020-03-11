@@ -26,13 +26,13 @@
 | 21                | 90+                   |
 
 ## Survival
-|Value |Any site grouping <br>var_agr_all_ages|Bone, Hodgkin and testis <br>var_agr_bone  |Other <br>var_agr_other       |All sites <br>var_agr_all_sites
-|------|-----------------|------------------------|-------------|-----------------|
-|0     |0-89             |                        |             |                 |
-|      |                 |                        |             |                 |
-|1     |                 |0-29                    |0-29         |0-29             |
-|2     |                 |30-39                   |30-49        |30-49            |
-|3     |                 |40-49                   |50-69        |50-69            |
-|4     |                 |50-69                   |70-79        |70-79            |
-|5     |                 |70-89                   |80-89        |80-89            |
-|6     |                 |90+                     |90+          |90+              |
+|Value |Any site grouping <br>(var_agr_all_ages)|Bone, Hodgkin and testis <br>(var_agr_bone)|Other (var_agr_other) <br>All sites (var_agr_all_sites)|
+|------|-----------------|------------------------|-------------|
+|0     |0-89             |                        |             |
+|      |                 |                        |             |
+|1     |                 |0-29                    |0-29         |
+|2     |                 |30-39                   |30-49        |
+|3     |                 |40-49                   |50-69        |
+|4     |                 |50-69                   |70-79        |
+|5     |                 |70-89                   |80-89        |
+|6     |                 |90+                     |90+          |
