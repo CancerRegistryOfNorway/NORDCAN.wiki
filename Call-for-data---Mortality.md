@@ -23,8 +23,11 @@ Filename example: no_2018_mortality_2020_02_23_13_10.CSV
 |-------------|-----------|-----------|-----------|-----------|----------|----------------|
 |Denmark      |           |           |           |           |          |                |
 |Faroe Islands|           |           |           |           |          |                |
-|Finland      |           |           | 1969-1988 | 1987-1995 | 1996 --> | 1953 --> (FCR) |
+|Finland      |           |           | 1969-1988 | 1987-1995 | 1996 --> | 1953 --> (*)   |
 |Greenland    |           |           |           |           |          |                |
 |Iceland      |           | 1951-1970 | 1971-1980 | 1981-1995 | 1996 --> |                |
 |Norway       | 1951-1957 | 1958-1968 | 1969-1985 | 1986-1995 | 1996 --> |                |
 |Sweden       | 1952-1957 | 1958-1968 | 1969-1986 | 1987-1996 | 1997 --> |                |
+* Finland computes death counts by cancer site in-house using cancer records which are coded in ICD-O-3;
+  Statistics Finland offers similar data under varying coding schemas and their data starts substantially
+  later
