@@ -10,13 +10,13 @@ This can be obtained, or calculated, using data from national official statistic
 ### Format of file
 The format of the file should be semi-colon separated text file (.csv) using UTF-8 encoding.
 Years to include: 1968–2018 (may include 2019/2020 if available)
-Filename convention: AA_2018_LIFETABLE_YYYY_MM_DD.CSV
+Filename convention: aa_2018_lifetable_yyyy_mm_dd.CSV
 
-AA: Two letter country code (ISO 3166-1 alpha-2 codes)
+aa: Two letter country code (ISO 3166-1 alpha-2 codes)
 2018: “index year” / last year of NORDCAN incidence data
-YYYY_MM_DD: file version numbering
+yyyy_mm_dd: file version numbering
 
-Filename example: **NO_2018_LIFETABLE_2020_02_07.CSV**
+Filename example: **no_2018_lifetable_2020_02_07.CSV**
 
 **Variable naming:**        
 | Variable name  | Variable label/explanation |
