@@ -36,7 +36,7 @@ Filename example: no_2018_incidence_2020_02_23_13:10.CSV
 | agr_all_sites 	| Agegroups to be used for other survival analysis 	| F2 	| Nordcan 	|  	| Created by R-program from Age 	|
 | period 	| First year of each 5-year period for date of incidence 	| A4 	| Nordcan 	| Last year of the last 5-year period = Last year of incidence 	| Created by R-program from YoI (or alternatively from Date_of_Incidence) 	|
 | excluded_ipm 	| Excluded from the incidence, prevalence or mortality-files 	| F2 	| Nordcan 	| 1 = No conversion from ICD-O-2 to ICD-O-3<br>2 = Error during check<br>3 = No conversion from ICD-O-3 to ICD-10<br>4 = Benign tumor in multiple check<br>5 = Duplicate in multiple check<br>9 = Could not be converted to NORDCAN entity 	| Created by R-program from results from IARCcrgCheckTools and from Entities 	|
-| sxcluded_s 	| Excluded from the survival-file 	| F2 	| Nordcan 	| 1 = Age 90+<br>2 = DCO3 = Autopsy<br>4 = Negative follow up 	| Created by R-program from Age, BoD, Autopsy and Surv_time. 	|
+| excluded_s 	| Excluded from the survival-file 	| F2 	| Nordcan 	| 1 = Age 90+<br>2 = DCO3 = Autopsy<br>4 = Negative follow up 	| Created by R-program from Age, BoD, Autopsy and Surv_time. 	|
 | clinical_stage 	| Calculation of stage using cTNM 	| A4 	| No 	|  	| Created by R-program from ct, cn, cm 	|
 | pathological_stage 	| Calculation of stage using pTNM 	| A4 	| No 	|  	| Created by R-program from pt, pn, pm<br>See comment above 	|
 | tnm_group 	| Grouping of ICD-10-codes fr solid tumors in TNM-manuals 	| F2 	| No 	|  	|  	|
