@@ -8,7 +8,7 @@ The end result of the incidence module should look like this:
 ![country_incidence_cases](https://github.com/CancerRegistryOfNorway/NORDCAN/blob/master/images/country_incidence_cases.png)
 
 ## Key to understand end result
-| ﻿"Variable name" 	| Description                                               	| How                                                                                                                              	|
+| ﻿Variable name 	| Description                                               	| How                                                                                                                              	|
 |-----------------	|-----------------------------------------------------------	|----------------------------------------------------------------------------------------------------------------------------------	|
 | entity          	| Entities code the case(s) belong to                       	|                                                                               	|
 | age             	| 5-year Age groups the case(s) belong to                   	| 	|
