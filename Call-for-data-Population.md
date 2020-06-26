@@ -18,4 +18,8 @@ Filename example: NO_2018_POPULATION_2020_02_23_13_10.CSV
 | pop_midyear | Population at mid-year for the combination of sex, region and age-group | F7 |  |  
 
 ## Population projections
-For predictions in NORDCAN, population projections are needed. They can be obtained from the national statistics bureaus. All projections contains a high growth projection, a main projection and a low growth projection. We use the main projection in NORDCAN. 
+For predictions in NORDCAN, population projections are needed. They can be obtained from the national statistics bureaus. All projections contains a high growth projection, a main projection and a low growth projection. We use the main (medium) projection in NORDCAN. 
+
+Projections should have the same data format as the population file, with 1-year age groups for each year and sex. 
+
+Filename example: NO_2018_PROJECTION_2020_02_23_13_10.CSV
