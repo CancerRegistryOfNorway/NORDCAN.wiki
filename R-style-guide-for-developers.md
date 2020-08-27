@@ -42,6 +42,9 @@ my_var = "something else"
 ```
 
 # Specific to using data.tables
+
+## Assignment
+
 Good:
 ```R
 dt[, "my_col" := my_values]
@@ -54,6 +57,23 @@ dt[, "my_col"] <- my_values
 dt[["my_col"]] <- my_values
 dt$my_col <- my_values
 dt$my_col[dt$my_other_col == 1] <- conditional_value
+```
+## When function output is a data.table
+
+Good:
+```R
+my_fun <- function(x) {
+  # .. some code
+  return(dt[])
+}
+```
+
+Bad (this still returns dt, but it won't print; a quirk of data.table):
+```R
+my_fun <- function(x) {
+  # .. some code
+  return(dt)
+}
 ```
 
 
