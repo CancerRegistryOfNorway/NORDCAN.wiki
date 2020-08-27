@@ -20,6 +20,9 @@ my_var = 1
 ```
 
 ## If-else
+
+Be mindful of appropriate spacing and write if-else conditions on multiple lines.
+
 Good:
 ```R
 if (a == 1) {
@@ -43,11 +46,16 @@ my_var = "something else"
 
 # Functions
 
+Refer to functions from other packages explicitly using `pkg::fun` instead of just `fun`.
+There are exceptions. You don't need to do that with e.g. data.table's `:=`, although
+it is actually a function.
+
 Good:
 ```R
 my_fun <- function(x) {
   # ... some code ...
   dt <- data.table::data.table(a = something, b = something_else)
+  dt[, "c" := something_else_again]
   # ... some code ...
   something <- basicepistats::stat_count(x)
   # ... some code ...
@@ -60,6 +68,7 @@ Bad:
 my_fun <- function(x) {
   # ... some code ...
   dt <- data.table(a = something, b = something_else)
+  dt[, "c" := something_else_again]
   # ... some code ...
   something <- stat_count(x)
   # ... some code ...
