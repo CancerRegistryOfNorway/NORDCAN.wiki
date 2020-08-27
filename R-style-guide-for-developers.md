@@ -2,6 +2,10 @@ We follow Google's R style guide (https://web.stanford.edu/class/cs109l/unrestri
 
 # General
 
+## Object names
+Good: my_var, my_fun
+Bad: myvar, myfun, MyVar, MyFun, myVar, myFun, My_Var, My_Fun, etc.
+
 ## Assignment
 
 Good:
