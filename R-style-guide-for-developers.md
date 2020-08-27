@@ -10,6 +10,10 @@ Bad: myvar, myfun, MyVar, MyFun, myVar, myFun, My_Var, My_Fun, etc.
 
 ## Assignment
 
+Let's avoid `=` for assignment. If `<-` is used consistently for assignment
+then assignments are easy to identify in code (and easy to separate from
+e.g. usage of function arguments such as `my_fun(arg = obj)`).
+
 Good:
 ```R
 my_var <- 1
@@ -80,6 +84,10 @@ my_fun <- function(x) {
 
 ## Assignment
 
+data.table has a different syntax for assignment to columns.
+Actually using the data.frame syntax for assignment can 
+cause problems (raise warnings)!
+
 Good:
 ```R
 dt[, "my_col" := my_values]
@@ -95,6 +103,11 @@ dt$my_col[dt$my_other_col == 1] <- conditional_value
 ```
 ## When function output is a data.table
 
+data.table has a quirk where a data.table output by a function should
+be returned as `dt[]` instead of `dt` to ensure printing will work.
+The object is returned correctly in either case, only the printing
+will not work immediately when output by a function using just `dt`.
+
 Good:
 ```R
 my_fun <- function(x) {
@@ -103,7 +116,7 @@ my_fun <- function(x) {
 }
 ```
 
-Bad (this still returns dt, but it won't print; a quirk of data.table):
+Bad:
 ```R
 my_fun <- function(x) {
   # .. some code
