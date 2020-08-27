@@ -1,5 +1,19 @@
 We follow Google's R style guide (https://web.stanford.edu/class/cs109l/unrestricted/resources/google-style.html) with the exception that we name nothing using CamelCase nor snail.case but always use snake_case.
 
+# General
+
+## Assignment
+
+Good:
+```R
+my_var <- 1
+```
+Bad:
+```R
+my_var = 1
+```
+
+## If-else
 Good:
 ```R
 if (a == 1) {
@@ -12,6 +26,28 @@ if (a == 1) {
 Bad:
 ```R
 if (a == 1) {my_var = "something"} else {my_var = "something else"}
+```
+```R
+if(a == 1){
+my_var = "something"
+}else{
+my_var = "something else"
+}
+```
+
+# Specific to using data.tables
+Good:
+```R
+dt[, "my_col" := my_values]
+dt[my_other_col == 1, "my_col" := conditional_value]
+```
+
+Bad:
+```R
+dt[, "my_col"] <- my_values
+dt[["my_col"]] <- my_values
+dt$my_col <- my_values
+dt$my_col[dt$my_other_col == 1] <- conditional_value
 ```
 
 
