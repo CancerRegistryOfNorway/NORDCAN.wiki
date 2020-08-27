@@ -41,6 +41,28 @@ my_var = "something else"
 }
 ```
 
+# Functions
+
+Good:
+```R
+my_fun <- function(x) {
+  # ... some code ...
+  something <- basicepistats::stat_count(x)
+  # ... some code ...
+  return(result)
+}
+```
+
+Bad:
+```R
+my_fun <- function(x) {
+  # ... some code ...
+  something <- stat_count(x)
+  # ... some code ...
+  return(result)
+}
+```
+
 # Specific to using data.tables
 
 ## Assignment
