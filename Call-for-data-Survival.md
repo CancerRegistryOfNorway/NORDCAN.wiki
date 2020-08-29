@@ -21,10 +21,10 @@ Filename example: **no_2018_lifetable_2020_02_07.CSV**
 **Variable naming:**        
 | Variable name  | Variable label/explanation |
 | ------------- | ------------- |
-| _year | “calender year”  |
-| sex  | “1-males or 2-females” |
-| _age | "age (years)" |
-| prob | “conditional probability for surviving one year” |
+| _year | calender year  |
+| sex   | 1 = Male , 2 = Female |
+| _age  | age (years) |
+| prob  | conditional probability for surviving one year |
 
 Data Sorted by: _year  sex  _age
 
