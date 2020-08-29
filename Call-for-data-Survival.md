@@ -22,7 +22,7 @@ Filename example: **no_2018_lifetable_2020_02_07.CSV**
 | Variable name  | Variable label/explanation |
 | ------------- | ------------- |
 | _year | “calender year”  |
-| sex  | “1-males or 0-females” |
+| sex  | “1-males or 2-females” |
 | _age | "age (years)" |
 | prob | “conditional probability for surviving one year” |
 
@@ -31,6 +31,6 @@ Data Sorted by: _year  sex  _age
 Observations uniquely identified by combinations of variables: _year sex  _age
 
 Example records for Norway:  
-2018;0;0;.997833  
-2018;0;1;.999895  
-2018;0;2;.999966
+2018;2;0;.997833  
+2018;2;1;.999895  
+2018;2;2;.999966
