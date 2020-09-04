@@ -8,6 +8,20 @@ Good: my_var, my_fun
 
 Bad: myvar, myfun, MyVar, MyFun, myVar, myFun, My_Var, My_Fun, etc.
 
+## Object element names
+
+Good: 
+```R
+my_list <- list(my_elem_1 = something, my_elem_2 = something_else)
+```
+
+Bad: 
+```R
+my_list <- list(MyElem1 = something, MyElem2 = something_else)
+my_list <- list(Elem1 = something, Elem2 = something_else)
+my_list <- list(My_Elem1 = something, My_Elem2 = something_else)
+```
+
 ## Assignment
 
 Let's avoid `=` for assignment. If `<-` is used consistently for assignment
