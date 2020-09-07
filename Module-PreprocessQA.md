@@ -5,13 +5,6 @@ The main purpose of the preprocess QA module is to make sure that the raw data e
 ## End result
 The end result of the preprocess QA module is a checked and approved version of the raw data file extracted from each registry (see [Call for data - Incidence](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Call-for-data---Incidence)). 
 
-### Format of file
-The format of the file should be semi-colon separated text file (.csv) using UTF-8 encoding. Filename convention: aa_2018_incidence_yyyy_mm_dd_hh_mm.CSV
-
-aa: Two letter country code (ISO 3166-1 alpha-2 codes) 2018: “index year” / last year of NORDCAN incidence data yyyy_mm_dd_hh_mm: file version numbering
-
-Filename example: no_2018_incidence_2020_02_23_13_10.CSV
-
 ## Checks and conversions for incidence done in the module
 ### General checks
 
