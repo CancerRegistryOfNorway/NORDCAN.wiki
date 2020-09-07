@@ -1,11 +1,11 @@
 # Call for data - Population files
 
 ## Format of raw data file
-The format of the raw data file should be semi-colon separated text file (.csv) using UTF-8 encoding. Filename convention: aa_2018_population_yyyy_mm_dd_hh_mm.CSV
+The format of the raw data file should be a file using UTF-8 encoding, which is possible to read into R. Filename convention: aa_2018_population_yyyy_mm_dd_hh_mm
 
 aa: Two letter country code (ISO 3166-1 alpha-2 codes) 2018: “index year” / last year of NORDCAN population data yyyy_mm_dd_hh_mm: file version numbering
 
-Filename example: NO_2018_POPULATION_2020_02_23_13_10.CSV
+Filename example: NO_2018_POPULATION_2020_02_23_13_10
 
 ## Population file
 | Variable name | Variable description | Format/Size | Coding |  
