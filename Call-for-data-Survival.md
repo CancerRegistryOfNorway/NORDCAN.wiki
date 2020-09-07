@@ -8,15 +8,15 @@ A national population life table containing the conditional probability of SURVI
 This can be obtained, or calculated, using data from national official statistics for each country. Alternatively, downloaded from a general source like the Human Mortality Database https://www.mortality.org/
 
 ### Format of file
-The format of the file should be semi-colon separated text file (.csv) using UTF-8 encoding.
+The format of the file should be a file using UTF-8 encoding, which is possible to read into R.
 Years to include: 1968–2018 (may include 2019/2020 if available)
-Filename convention: aa_2018_lifetable_yyyy_mm_dd.CSV
+Filename convention: aa_2018_lifetable_yyyy_mm_dd
 
 aa: Two letter country code (ISO 3166-1 alpha-2 codes)
 2018: “index year” / last year of NORDCAN incidence data
 yyyy_mm_dd: file version numbering
 
-Filename example: **no_2018_lifetable_2020_02_07.CSV**
+Filename example: **no_2018_lifetable_2020_02_07**
 
 **Variable naming:**        
 | Variable name  | Variable label/explanation |
