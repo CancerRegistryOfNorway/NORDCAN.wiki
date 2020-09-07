@@ -2,11 +2,11 @@
 The incidence call for data is the main cancer case file, and is used for both incidence, prevalence and survival. The call for data is made to be as similar as possible to the ENCR/JRC call for data. This is to make it easier to deliver data for both ANCR-projects and ENCR-projects. 
 
 ## Format of raw data file
-The format of the raw data file should be semi-colon separated text file (.csv) using UTF-8 encoding. Filename convention: aa_2018_incidence_yyyy_mm_dd_hh_mm.csv
+The format of the raw data file should be a file using UTF-8 encoding which is possible to read into R. Filename convention: aa_2018_incidence_yyyy_mm_dd_hh_mm.csv
 
 aa: Two letter country code (ISO 3166-1 alpha-2 codes) 2018: “index year” / last year of NORDCAN incidence data yyyy_mm_dd_hh_mm: file version numbering
 
-Filename example: no_2018_incidence_2020_02_23_13_10.CSV
+Filename example: no_2018_incidence_2020_02_23_13_10
 
 ## Data to be extracted from each registry
 The raw data file should adhere to the following specification. The registries need to do some conversions themselves to ensure that the data fits the specification. The R-programs will handle exclusion of benign tumors, multiple tumors, basal cell carcinomas etc., so there is no need to manually exclude these if this is not already done in the source.
