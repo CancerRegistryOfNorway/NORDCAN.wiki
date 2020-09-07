@@ -1,11 +1,11 @@
 # Call for data - Mortality file
 
 ## Format of raw data file
-The format of the raw data file should be semi-colon separated text file (.csv) using UTF-8 encoding. Filename convention: aa_2018_mortality_yyyy_mm_dd_hh_mm.CSV
+The format of the raw data file should be a file using UTF-8 encoding, which is possible to read into R. Filename convention: aa_2018_mortality_yyyy_mm_dd_hh_mm
 
 aa: Two letter country code (ISO 3166-1 alpha-2 codes) 2018: “index year” / last year of NORDCAN mortality data yyyy_mm_dd_hh_mm: file version numbering
 
-Filename example: no_2018_mortality_2020_02_23_13_10.CSV
+Filename example: no_2018_mortality_2020_02_23_13_10
 
 # Data to be extracted:
 | ﻿Variable name | Variable description | Format/Size | Coding |
