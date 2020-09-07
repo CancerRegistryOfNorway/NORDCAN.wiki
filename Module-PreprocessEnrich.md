@@ -7,13 +7,6 @@ The enrich module partly depends on conversions and checks done in the [IARCcrgC
 ## End result
 The end result of the preprocess Enrich module is an enriched version of the raw data file extracted from each registry (see [Call for data - Incidence](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Call-for-data---Incidence) and [Preprocess QA module](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Module-PreprocessQA)). 
 
-### Format of file
-The format of the file should be semi-colon separated text file (.csv) using UTF-8 encoding. Filename convention: aa_2018_incidence_yyyy_mm_dd_hh_mm.CSV
-
-aa: Two letter country code (ISO 3166-1 alpha-2 codes) 2018: “index year” / last year of NORDCAN incidence data yyyy_mm_dd_hh_mm: file version numbering
-
-Filename example: no_2018_incidence_2020_02_23_13:10.CSV
-
 ## Enrichment done in the module
 | ﻿Variable name            	| Variable label/description                                                                  	| Format/Length 	| Mandatory Nordcan/JRC 	| Coding                                                       	| Origin                                                                                                                                                             	|
 |--------------------------	|---------------------------------------------------------------------------------------------	|---------------	|-----------------------	|--------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
