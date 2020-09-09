@@ -15,7 +15,7 @@ This can be obtained, or calculated, using data from national official statistic
 | age  | age (years) |
 | prob  | conditional probability for surviving one year |
 
-Data Sorted by: _year  sex  _age
+Data Sorted by: year  sex  age
 
 Observations uniquely identified by combinations of variables: _year sex  _age
 
