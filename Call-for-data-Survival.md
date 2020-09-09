@@ -17,7 +17,7 @@ This can be obtained, or calculated, using data from national official statistic
 
 Data Sorted by: year  sex  age
 
-Observations uniquely identified by combinations of variables: _year sex  _age
+Observations uniquely identified by combinations of variables: year sex age
 
 Example records for Norway:  
 2018;2;0;.997833  
