@@ -1,6 +1,6 @@
-# Call for data - Survival files
+# Call for data - Survival
 
-## 1. The survival call for data uses _the same cancer case file as incidence and prevalence_. 
+## 1. The survival call for data uses _the same cancer case data as incidence and prevalence_. 
 ## 2. Life table file to prepare in each country:
 
 A national population life table containing the conditional probability of SURVIVING the next year for each combination of values of the demographic variables; age, year and sex.
