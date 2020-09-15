@@ -1,5 +1,7 @@
 # Call for data - Mortality
 
+The call for data for mortality includes cancer-specific mortality - not all cause mortality. 
+
 # Data to be extracted:
 | ﻿Variable name | Variable description | Format/Size | Coding |
 |------------------|--------------------------------------------------------------------------------------|-------------|---------------------------------------|
