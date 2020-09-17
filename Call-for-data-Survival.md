@@ -12,7 +12,7 @@ This can be obtained, or calculated, using data from national official statistic
 | ------------- | ------------- |
 | year | calendar year  |
 | sex   | 1 = Male , 2 = Female |
-| age  | age (years) |
+| age  | age (years 0-90) |
 | prob  | conditional probability for surviving one year |
 
 Data Sorted by: year  sex  age
