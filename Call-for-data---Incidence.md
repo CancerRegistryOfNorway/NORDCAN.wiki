@@ -4,6 +4,12 @@ The incidence call for data is the main cancer case dataset, and is used for bot
 ## Data to be extracted from each registry
 The raw data file should adhere to the following specification. The registries need to do some conversions themselves to ensure that the data fits the specification. The R-programs will handle exclusion of benign tumors, multiple tumors, basal cell carcinomas etc., so there is no need to manually exclude these if this is not already done in the source.
 
+### Preparations 
+We recommend the following: 
+* Cases where end_of_follow_up is before date_of_incidence and vit_sta = 3 should be excluded
+* Cases where date_of_incidence is before date_of_birth should can happen if date of incidence is set to the 1st of the month. These can be corrected manually in the dataset before using them in the R-modules, or can be excluded
+* Cases with missing information on region should be included in the country total, that is: given the country code as regional code (see [Regions](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Specification-Regions)). 
+
 **_Variables only marked as mandatory for JRC can be excluded in NORDCAN_**
 
 A = String/char format  
