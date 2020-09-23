@@ -13,6 +13,6 @@ The end result of the incidence module should look like this:
 | entity          	| Entities code the case(s) belong to                       	|                                                                               	|
 | age             	| 5-year Age groups the case(s) belong to                   	| 	|
 | year            	| year of diagnosis for the case(s)                         	| |
-| cm              	| number of cases per entity, agegroup and year for males   	| |
-| ck              	| number of cases per entity, agegroup and year for females 	| |
+| sex            	| sex                         	| |
 | region          	| Region the case(s) belong to                              	| |
+| cancer_record_count   | Number of cancer records in stratum                               	| |
