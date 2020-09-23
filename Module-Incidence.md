@@ -9,7 +9,7 @@ There should be these columns:
 | ﻿Variable name 	| Description                                               	| How                                                                                                                              	|
 |-----------------	|-----------------------------------------------------------	|----------------------------------------------------------------------------------------------------------------------------------	|
 | entity          	| Entities code the case(s) belong to                       	|                                                                               	|
-| age             	| 5-year Age groups the case(s) belong to                   	| 	|
+| agegroup             	| 5-year Age groups the case(s) belong to                   	| 	|
 | year            	| year of diagnosis for the case(s)                         	| |
 | sex            	| sex                         	| |
 | region          	| Region the case(s) belong to                              	| |
