@@ -12,11 +12,11 @@ The end result of the IMP quality module should look like this:
 ## Key to understand end result
 | ﻿**Variable name**     | **Description**                                                     | **How** |
 |-------------------|-----------------------------------------------------------------|-----|
-| per               | first year of 5-year time period                                |     |
+| period               | first year of 5-year time period                                |     |
 | sex               | sex of patients                                                 |     |
 | entity            | [Entity](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Specification-Entities) for the cases                                          |     |
-| geo               | [Region](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Specification-Regions) for the cases                                            |     |
-| cases             | number of cases for that sex, entity, period and country/region |     |
-| MV_percent_round  | percentage of cases morphologically verified                    |     |
-| DCO_percent_round | percentage of cases with DCO as basis                           |     |
-| mi_percent_round  | mortality-to-incidence ratio                                    |     |
+| region               | [Region](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Specification-Regions) for the cases                                            |     |
+| cancer_record_count             | number of cases for that sex, entity, period and country/region |     |
+| percentage MV  | percentage of cases morphologically verified                    |     |
+| percentage DCO | percentage of cases with DCO as basis                           |     |
+| mi_ratio  | mortality-to-incidence ratio                                    |     |
