@@ -14,7 +14,7 @@ We recommend the following:
 
 ### File - type and name
 The prepared file needs to be in a format that can be read into R.  
-There are no rules for filename, but naming the file **unprocessed_cancer_record_dataset** might make it easier to use the R-modules. 
+There are no rules for filename. Examples in instructions use the name **unprocessed_cancer_record_dataset**.  
 
 ### Data types
 A = String/char format  
