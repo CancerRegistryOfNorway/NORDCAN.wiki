@@ -1,5 +1,15 @@
 # Call for data - Population
 
+### File - type and name
+The prepared file needs to be in a format that can be read into R.  
+There are no rules for filename. Examples in instructions use the name **general_population_size_dataset**.  
+
+### Data types
+A = String/char format  
+F = Number/integer format  
+Size = maximum allowed size for the variable  
+Example: A50 = String variable, allowing maximum 50 characters/numbers.
+
 ## Population file
 | Variable name | Variable description | Format/Size | Coding |  
 |---------------|-------------------------------------------------------------------------------------|-------------|---------------------------------------------------------------------------------------------|
