@@ -2,6 +2,17 @@
 
 The call for data for mortality includes cancer-specific mortality - not all cause mortality. 
 
+### File - type and name
+The prepared file needs to be in a format that can be read into R.  
+There are no rules for filename. Examples in instructions use the name **unprocessed_cancer_death_count_dataset**. 
+
+### Data types
+A = String/char format  
+F = Number/integer format  
+Size = maximum allowed size for the variable  
+Example: A50 = String variable, allowing maximum 50 characters/numbers.
+ 
+
 # Data to be extracted:
 | ﻿Variable name | Variable description | Format/Size | Coding |
 |------------------|--------------------------------------------------------------------------------------|-------------|---------------------------------------|
