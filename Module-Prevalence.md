@@ -11,9 +11,8 @@ The end result of the prevalence module should look like this:
 | ﻿**Variable name** | **Description**                      |**How**|
 |---------------|----------------------------------|-------|
 | region        | [Region](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Specification-Regions) for the prevalent cases   |       |
-| year          | Year of prevalent cases          |       |
+| year_of_observation          | the end of each year given here is the point of observation          |       |
 | entity        | [Entity](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Specification-Entities) for the prevalent cases |       |
-| age           | 5-year [Age groups](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Specification-Age-groups) for the cases  |       |
-| prevm         | prevalent cases among men        |       |
-| prevk         | prevalent cases among women      |       |
-| survival      | prevalence time in years         |       |
+| agegroup           | 5-year [Age groups](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Specification-Age-groups) for the cases  |       |
+| sex         | sex     |       |
+| full_years_since_entry      | full years between the point of observation and time of enty         |       |
