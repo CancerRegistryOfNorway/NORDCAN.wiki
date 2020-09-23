@@ -12,6 +12,11 @@ We recommend the following:
 
 **_Variables only marked as mandatory for JRC can be excluded in NORDCAN_**
 
+### File - type and name
+The prepared file needs to be in a format that can be read into R.  
+There are no rules for filename, but naming the file **unprocessed_cancer_record_dataset** might make it easier to use the R-modules. 
+
+### Data types
 A = String/char format  
 F = Number/integer format  
 Size = maximum allowed size for the variable  
