@@ -12,4 +12,4 @@ The purpose of the prevalence module is to use the file from the Preprocess Enri
 | agegroup           | 5-year [Age groups](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Specification-Age-groups) for the cases  |       |
 | sex         | sex     |       |
 | full_years_since_entry      | full years between the point of observation and time of entry         |       |
-| cancer_patient_count      | number of cancer patients in stratum         |       |
+| prevalent_patient_count      | number of prevalent cancer patients in stratum         |       |
