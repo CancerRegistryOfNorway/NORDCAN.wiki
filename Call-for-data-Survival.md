@@ -7,6 +7,10 @@ A national population life table containing the conditional probability of SURVI
 
 This can be obtained, or calculated, using data from national official statistics for each country. Alternatively, downloaded from a general source like the Human Mortality Database https://www.mortality.org/
 
+### File - type and name
+The prepared file needs to be in a format that can be read into R.  
+There are no rules for filename. Examples in instructions use the name **national_population_life_table**.  
+
 **Variable naming:**        
 | Variable name  | Variable label/explanation |
 | ------------- | ------------- |
