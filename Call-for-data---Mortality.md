@@ -22,7 +22,7 @@ Example: A50 = String variable, allowing maximum 50 characters/numbers.
 | agegroup | 5-year age group | F2 | See [Age groups](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Specification-Age-groups) |
 | icd_code | Cause of Death | A5 | Valid code in ICD <br> 99999 |
 | icd_version | ICD-version used in that record | F2 | 7 = ICD7 <br> 8 = ICD8 <br> 9 = ICD9 <br> 10 = ICD10 |
-| death_count | Number of deaths for the combination of year of death, sex, region, agegroup and CoD | F4 |  |
+| cancer_death_count | Number of deaths for the combination of year of death, sex, region, agegroup and CoD | F4 |  |
 
 ## CoD-versions 
 |             | ICD-6     | ICD-7     | ICD-8     | ICD-9     | ICD-10   | ICD-O-3        |
