@@ -10,8 +10,12 @@ There are no rules for filename. Examples in instructions use the name **unproce
 A = String/char format  
 F = Number/integer format  
 Size = maximum allowed size for the variable  
-Example: A50 = String variable, allowing maximum 50 characters/numbers.
- 
+Example: A50 = String variable, allowing maximum 50 characters/numbers.  
+
+### ICD-codes
+ICD-codes have a maximum length of 4. If a 5th digit exists in old ICD-codes, this needs to be removed, i.e. "14000" must be changed to "1400"  
+Special characters in codes, like "-", "." or ";" also needs to be removed, i.e. "140-0" must be changed to "1400".  
+A leading letter (most often "C" or "D") is allowed for ICD10. Only numbers are allowed for ICD6-ICD9.  
 
 # Data to be extracted:
 | ﻿Variable name | Variable description | Format/Size | Coding |
@@ -20,8 +24,8 @@ Example: A50 = String variable, allowing maximum 50 characters/numbers.
 | sex | Sex of population | F1 | 1 = Male <br> 2 = Female <br>3 = Other & unknown |
 | region | Country/region | F2 | See [Regions](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Specification-Regions) |
 | agegroup | 5-year age group | F2 | See [Age groups](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Specification-Age-groups) |
-| icd_code | Cause of Death | A5 | Valid code in ICD <br> 99999 |
-| icd_version | ICD-version used in that record | F2 | 7 = ICD7 <br> 8 = ICD8 <br> 9 = ICD9 <br> 10 = ICD10 |
+| icd_code | Cause of Death | A4 | Valid code in ICD <br> 9999 |
+| icd_version | ICD-version used in that record | F2 | 6 = ICD6 <br> 7 = ICD7 <br> 8 = ICD8 <br> 9 = ICD9 <br> 10 = ICD10 |
 | cancer_death_count | Number of deaths for the combination of year of death, sex, region, agegroup and CoD | F4 |  |
 
 ## CoD-versions 
