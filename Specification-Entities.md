@@ -5,4 +5,4 @@ Entities are used both for incidence, prevalence, mortality and survival. Mortal
 
 For incidence, prevalence and survival, ICD10-codes is set by IARCcrgCheckTools from ICDO3 topography and morphology. 
 
-For mortality, ICD10-codes for earlier years (before ICD10 was used) is converted from ICD7-ICD9. 
+For mortality, ICD10-codes for earlier years (before ICD10 was used) is converted from ICD6-ICD9. 
