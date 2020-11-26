@@ -9,6 +9,8 @@ For mortality, ICD10-codes for earlier years (before ICD10 was used) is converte
 
 ## Changes between 8.2 and 9.0
 
+(Dev note: this table was formed manually by pasting the result of `knitr::kable(data.table::fread("https://raw.githubusercontent.com/CancerRegistryOfNorway/NORDCAN/master/specifications/entity_8.2_vs_9.0.csv"))` here)
+
 | entity|description_en                                                    |in_8.2 |in_9.0 |comment                                                                                                         |
 |------:|:-----------------------------------------------------------------|:------|:------|:---------------------------------------------------------------------------------------------------------------|
 |     10|Lip                                                               |Yes    |Yes    |C00.5 is removed from here in 9.0                                                                               |
