@@ -9,95 +9,95 @@ For mortality, ICD10-codes for earlier years (before ICD10 was used) is converte
 
 ## Changes between 8.2 and 9.0
 
-|entity |description_en                                                    |in_8.2 |in_9.0 |comment                                             |
-|:------|:-----------------------------------------------------------------|:------|:------|:---------------------------------------------------|
-|10     |Lip                                                               |Yes    |Yes    |NA                                                  |
-|20     |Oral Cavity                                                       |Yes    |Yes    |NA                                                  |
-|30     |Salivary glands                                                   |Yes    |Yes    |NA                                                  |
-|40     |Oropharynx                                                        |Yes    |Yes    |NA                                                  |
-|41     |Nasopharynx                                                       |Yes    |Yes    |NA                                                  |
-|50     |Hypopharynx                                                       |Yes    |Yes    |NA                                                  |
-|51     |Pharynx, ill defined                                              |Yes    |Yes    |NA                                                  |
-|60     |Oesophagus                                                        |Yes    |Yes    |NA                                                  |
-|70     |Stomach                                                           |Yes    |Yes    |NA                                                  |
-|80     |Small intestine                                                   |Yes    |Yes    |NA                                                  |
-|90     |Colon                                                             |Yes    |Yes    |NA                                                  |
-|100    |Rectum                                                            |Partly |Yes    |Anal cancer (C21) is removed from this group in 9.0 |
-|110    |Liver                                                             |Yes    |Yes    |NA                                                  |
-|120    |Gallbladder                                                       |Yes    |Yes    |NA                                                  |
-|130    |Pancreas                                                          |Yes    |Yes    |NA                                                  |
-|140    |Nasal Cavity, middle ear and sinuses                              |Yes    |Yes    |NA                                                  |
-|150    |Larynx                                                            |Yes    |Yes    |NA                                                  |
-|160    |Lung                                                              |Yes    |Yes    |NA                                                  |
-|170    |Pleura                                                            |Yes    |Yes    |NA                                                  |
-|180    |Breast                                                            |Yes    |Yes    |NA                                                  |
-|190    |Cervix uteri                                                      |Yes    |Yes    |NA                                                  |
-|200    |Corpus uteri                                                      |Yes    |Yes    |NA                                                  |
-|210    |Uterus, other                                                     |Yes    |Yes    |NA                                                  |
-|220    |Ovary and tubes                                                   |Yes    |Yes    |NA                                                  |
-|227    |Vulva                                                             |No     |Yes    |NA                                                  |
-|228    |Vagina                                                            |No     |Yes    |NA                                                  |
-|229    |Other female genital organs                                       |No     |Yes    |NA                                                  |
-|230    |Vulva, vagina and other female genital organs                     |Yes    |Yes    |NA                                                  |
-|240    |Prostate                                                          |Yes    |Yes    |NA                                                  |
-|250    |Testis                                                            |Yes    |Yes    |NA                                                  |
-|260    |Penis and other male genital organs                               |Yes    |Yes    |NA                                                  |
-|270    |Kidney                                                            |Yes    |Yes    |NA                                                  |
-|280    |Bladder and urinary tract                                         |Yes    |Yes    |NA                                                  |
-|290    |Melanoma of skin                                                  |Yes    |Yes    |NA                                                  |
-|300    |Skin, non-melanoma                                                |Yes    |Yes    |NA                                                  |
-|310    |Eye                                                               |Yes    |Yes    |NA                                                  |
-|316    |Meningeomas                                                       |No     |Yes    |NA                                                  |
-|317    |Gliomas                                                           |No     |Yes    |NA                                                  |
-|318    |Nerve sheet tumors                                                |No     |No     |NA                                                  |
-|319    |Other brain and CNS                                               |No     |Yes    |NA                                                  |
-|320    |Brain and CNS                                                     |Yes    |Yes    |NA                                                  |
-|330    |Thyroid                                                           |Yes    |Yes    |NA                                                  |
-|340    |Bone                                                              |Yes    |Yes    |NA                                                  |
-|350    |Soft tissues                                                      |Yes    |Yes    |NA                                                  |
-|360    |Non Hodgkin lymphomas                                             |Yes    |Yes    |C880 is moved here in 9.0                           |
-|370    |Hodgkin lymphomas                                                 |Yes    |Yes    |NA                                                  |
-|380    |Multiple myelomas                                                 |Yes    |Yes    |NA                                                  |
-|390    |Myelodysplastic syndromes                                         |Yes    |Yes    |NA                                                  |
-|392    |Myeloproliferative diseases                                       |Yes    |Yes    |NA                                                  |
-|394    |Other hematopoietic diseases                                      |Yes    |Yes    |C88.0 is removed from here in 9.0                   |
-|401    |Acute lymphatic leukaemias                                        |Yes    |Yes    |NA                                                  |
-|402    |Chronic lymphatic leukaemias                                      |Yes    |Yes    |NA                                                  |
-|403    |Other and unspecified lymphatic leukaemias                        |Yes    |Yes    |NA                                                  |
-|404    |Acute myeloid leukaemias                                          |Yes    |Yes    |NA                                                  |
-|405    |Chronic myeloid leukaemias                                        |Yes    |Yes    |NA                                                  |
-|406    |Other and unspecified myeloid leukaemia                           |Yes    |Yes    |NA                                                  |
-|407    |Leukaemia, cell unspecified                                       |Yes    |Yes    |NA                                                  |
-|410    |Other specified cancers                                           |Partly |Yes    |Anal cancer (C21) is put into this group in 9.0     |
-|420    |Other and ill-defined cancers                                     |Yes    |Yes    |NA                                                  |
-|430    |Malignant haematopoietic diseases                                 |Yes    |Yes    |NA                                                  |
-|431    |Non Hodgkin lymphoma NOS                                          |No     |Yes    |NA                                                  |
-|434    |Classical Hodgkin lymphoma                                        |No     |Yes    |NA                                                  |
-|435    |Chronic lymphocytic leukaemia/small lymphocytic lymphoma          |No     |Yes    |NA                                                  |
-|436    |Immunoproliferative diseases                                      |No     |Yes    |NA                                                  |
-|437    |Mantle cell/centrocytic                                           |No     |Yes    |NA                                                  |
-|438    |Follicular B lymphoma                                             |No     |Yes    |NA                                                  |
-|439    |Diffuse B lymphoma                                                |No     |Yes    |NA                                                  |
-|440    |Burkitt's lymphoma                                                |No     |Yes    |NA                                                  |
-|441    |Marginal zone lymphoma                                            |No     |Yes    |NA                                                  |
-|442    |T lymphoma cutenaeous                                             |No     |Yes    |NA                                                  |
-|443    |Other T cell lymphomas                                            |No     |Yes    |NA                                                  |
-|444    |Lymphoblastic lymphoma/Acute (precursor cell) lymphatic leukaemia |No     |Yes    |NA                                                  |
-|445    |Plasma cell neoplasms                                             |No     |Yes    |NA                                                  |
-|446    |Mature B cell leukaemia                                           |No     |Yes    |NA                                                  |
-|448    |Lymphatic leukaemia, NOS                                          |No     |Yes    |NA                                                  |
-|449    |Leukaemia, NOS                                                    |No     |Yes    |NA                                                  |
-|450    |Myeloid leukaemia, NOS                                            |No     |Yes    |NA                                                  |
-|451    |Acute myeloid leukaemia                                           |No     |Yes    |NA                                                  |
-|452    |Myeloproliferative neoplasms                                      |No     |Yes    |NA                                                  |
-|453    |Myelodysplastic syndrome                                          |No     |Yes    |NA                                                  |
-|454    |Myelodysplastic/myeloproliferative neoplasms NOS                  |No     |Yes    |NA                                                  |
-|455    |Other and unscpecified lymphomas                                  |No     |Yes    |NA                                                  |
-|456    |Other and unspecified leukaemias                                  |No     |Yes    |NA                                                  |
-|510    |Lip, oral cavity and pharynx                                      |Yes    |Yes    |NA                                                  |
-|520    |Colorectal                                                        |Partly |Yes    |Anal cancer (C21) is removed from this group in 9.0 |
-|888    |Basal cell carcinoma                                              |Yes    |Yes    |NA                                                  |
-|970    |All sites but non-melanoma skin cancer, breast and prostate       |Yes    |Yes    |NA                                                  |
-|980    |All sites                                                         |Yes    |Yes    |NA                                                  |
-|990    |All sites but non-melanoma skin cancer                            |Yes    |Yes    |NA                                                  |
-|999    |Not included in NORDCAN                                           |Yes    |Yes    |NA                                                  |
+| entity|description_en                                                    |in_8.2 |in_9.0 |comment                                                                                                         |
+|------:|:-----------------------------------------------------------------|:------|:------|:---------------------------------------------------------------------------------------------------------------|
+|     10|Lip                                                               |Yes    |Yes    |C00.5 is removed from here in 9.0                                                                               |
+|     20|Oral Cavity                                                       |Yes    |Yes    |C00.5 is moved here in 9.0. C05.8 and C05.9 is moved here in 9.0                                                |
+|     30|Salivary glands                                                   |Yes    |Yes    |                                                                                                                |
+|     40|Oropharynx                                                        |Yes    |Yes    |C14 is moved here. Old entity 51 (Pharynx, ill defined) is removed. C05.8 and C05.9 is removed from here in 9.0 |
+|     41|Nasopharynx                                                       |Yes    |Yes    |                                                                                                                |
+|     50|Hypopharynx                                                       |Yes    |Yes    |                                                                                                                |
+|     51|Pharynx, ill defined                                              |Yes    |No     |                                                                                                                |
+|     60|Oesophagus                                                        |Yes    |Yes    |                                                                                                                |
+|     70|Stomach                                                           |Yes    |Yes    |                                                                                                                |
+|     80|Small intestine                                                   |Yes    |Yes    |                                                                                                                |
+|     90|Colon                                                             |Yes    |Yes    |                                                                                                                |
+|    100|Rectum                                                            |Partly |Yes    |Anal cancer (C21) is removed from this group in 9.0                                                             |
+|    110|Liver                                                             |Yes    |Yes    |                                                                                                                |
+|    120|Gallbladder                                                       |Yes    |Yes    |                                                                                                                |
+|    130|Pancreas                                                          |Yes    |Yes    |                                                                                                                |
+|    140|Nasal Cavity, middle ear and sinuses                              |Yes    |Yes    |                                                                                                                |
+|    150|Larynx                                                            |Yes    |Yes    |                                                                                                                |
+|    160|Lung                                                              |Yes    |Yes    |                                                                                                                |
+|    170|Pleura                                                            |Yes    |Yes    |                                                                                                                |
+|    180|Breast                                                            |Yes    |Yes    |                                                                                                                |
+|    190|Cervix uteri                                                      |Yes    |Yes    |                                                                                                                |
+|    200|Corpus uteri                                                      |Yes    |Yes    |                                                                                                                |
+|    210|Uterus, other                                                     |Yes    |Yes    |                                                                                                                |
+|    220|Ovary and tubes                                                   |Yes    |Yes    |                                                                                                                |
+|    227|Vulva                                                             |No     |Yes    |                                                                                                                |
+|    228|Vagina                                                            |No     |Yes    |                                                                                                                |
+|    229|Other female genital organs                                       |No     |Yes    |                                                                                                                |
+|    230|Vulva, vagina and other female genital organs                     |Yes    |Yes    |                                                                                                                |
+|    240|Prostate                                                          |Yes    |Yes    |                                                                                                                |
+|    250|Testis                                                            |Yes    |Yes    |                                                                                                                |
+|    260|Penis and other male genital organs                               |Yes    |Yes    |                                                                                                                |
+|    270|Kidney                                                            |Yes    |Yes    |                                                                                                                |
+|    280|Bladder and urinary tract                                         |Yes    |Yes    |                                                                                                                |
+|    290|Melanoma of skin                                                  |Yes    |Yes    |                                                                                                                |
+|    300|Skin, non-melanoma                                                |Yes    |Yes    |                                                                                                                |
+|    310|Eye                                                               |Yes    |Yes    |                                                                                                                |
+|    316|Meningeomas                                                       |No     |Yes    |                                                                                                                |
+|    317|Gliomas                                                           |No     |Yes    |                                                                                                                |
+|    318|Nerve sheet tumors                                                |No     |No     |                                                                                                                |
+|    319|Other brain and CNS                                               |No     |Yes    |                                                                                                                |
+|    320|Brain and CNS                                                     |Yes    |Yes    |D35.2 and D44.3 removed from here in 9.0 (into 315/321 which is not in NORDCAN 8.2)                             |
+|    330|Thyroid                                                           |Yes    |Yes    |                                                                                                                |
+|    340|Bone                                                              |Yes    |Yes    |                                                                                                                |
+|    350|Soft tissues                                                      |Yes    |Yes    |                                                                                                                |
+|    360|Non Hodgkin lymphomas                                             |Yes    |Yes    |C880 is moved here in 9.0                                                                                       |
+|    370|Hodgkin lymphomas                                                 |Yes    |Yes    |                                                                                                                |
+|    380|Multiple myelomas                                                 |Yes    |Yes    |                                                                                                                |
+|    390|Myelodysplastic syndromes                                         |Yes    |Yes    |                                                                                                                |
+|    392|Myeloproliferative diseases                                       |Yes    |Yes    |                                                                                                                |
+|    394|Other hematopoietic diseases                                      |Yes    |Yes    |C88.0 is removed from here in 9.0                                                                               |
+|    401|Acute lymphatic leukaemias                                        |Yes    |Yes    |                                                                                                                |
+|    402|Chronic lymphatic leukaemias                                      |Yes    |Yes    |                                                                                                                |
+|    403|Other and unspecified lymphatic leukaemias                        |Yes    |Yes    |                                                                                                                |
+|    404|Acute myeloid leukaemias                                          |Yes    |Yes    |                                                                                                                |
+|    405|Chronic myeloid leukaemias                                        |Yes    |Yes    |                                                                                                                |
+|    406|Other and unspecified myeloid leukaemia                           |Yes    |Yes    |                                                                                                                |
+|    407|Leukaemia, cell unspecified                                       |Yes    |Yes    |                                                                                                                |
+|    410|Other specified cancers                                           |Partly |Yes    |Anal cancer (C21) is put into this group in 9.0                                                                 |
+|    420|Other and ill-defined cancers                                     |Yes    |Yes    |                                                                                                                |
+|    430|Malignant haematopoietic diseases                                 |Yes    |Yes    |                                                                                                                |
+|    431|Non Hodgkin lymphoma NOS                                          |No     |Yes    |                                                                                                                |
+|    434|Classical Hodgkin lymphoma                                        |No     |Yes    |                                                                                                                |
+|    435|Chronic lymphocytic leukaemia/small lymphocytic lymphoma          |No     |Yes    |                                                                                                                |
+|    436|Immunoproliferative diseases                                      |No     |Yes    |                                                                                                                |
+|    437|Mantle cell/centrocytic                                           |No     |Yes    |                                                                                                                |
+|    438|Follicular B lymphoma                                             |No     |Yes    |                                                                                                                |
+|    439|Diffuse B lymphoma                                                |No     |Yes    |                                                                                                                |
+|    440|Burkitt's lymphoma                                                |No     |Yes    |                                                                                                                |
+|    441|Marginal zone lymphoma                                            |No     |Yes    |                                                                                                                |
+|    442|T lymphoma cutenaeous                                             |No     |Yes    |                                                                                                                |
+|    443|Other T cell lymphomas                                            |No     |Yes    |                                                                                                                |
+|    444|Lymphoblastic lymphoma/Acute (precursor cell) lymphatic leukaemia |No     |Yes    |                                                                                                                |
+|    445|Plasma cell neoplasms                                             |No     |Yes    |                                                                                                                |
+|    446|Mature B cell leukaemia                                           |No     |Yes    |                                                                                                                |
+|    448|Lymphatic leukaemia, NOS                                          |No     |Yes    |                                                                                                                |
+|    449|Leukaemia, NOS                                                    |No     |Yes    |                                                                                                                |
+|    450|Myeloid leukaemia, NOS                                            |No     |Yes    |                                                                                                                |
+|    451|Acute myeloid leukaemia                                           |No     |Yes    |                                                                                                                |
+|    452|Myeloproliferative neoplasms                                      |No     |Yes    |                                                                                                                |
+|    453|Myelodysplastic syndrome                                          |No     |Yes    |                                                                                                                |
+|    454|Myelodysplastic/myeloproliferative neoplasms NOS                  |No     |Yes    |                                                                                                                |
+|    455|Other and unscpecified lymphomas                                  |No     |Yes    |                                                                                                                |
+|    456|Other and unspecified leukaemias                                  |No     |Yes    |                                                                                                                |
+|    510|Lip, oral cavity and pharynx                                      |Yes    |Yes    |                                                                                                                |
+|    520|Colorectal                                                        |Partly |Yes    |Anal cancer (C21) is removed from this group in 9.0                                                             |
+|    888|Basal cell carcinoma                                              |Yes    |Yes    |                                                                                                                |
+|    970|All sites but non-melanoma skin cancer, breast and prostate       |Yes    |Yes    |                                                                                                                |
+|    980|All sites                                                         |Yes    |Yes    |                                                                                                                |
+|    990|All sites but non-melanoma skin cancer                            |Yes    |Yes    |                                                                                                                |
+|    999|Not included in NORDCAN                                           |Yes    |Yes    |                                                                                                                |
