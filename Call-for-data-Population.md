@@ -29,3 +29,20 @@ NORDPRED uses 5 x 5-year periods for predictions, so 25 years of population pred
 The agegroup column should start from 1 and have at least age groups 1-101, where age group 101 is for ages 100+.
 
 The first year in this table should be the one after the last year in the population size table.
+
+This table would look like something like this:
+
+| sex| region| year| agegroup| pop_midyear| pop_endofyear|
+|---:|------:|----:|--------:|-----------:|-------------:|
+|   2|     35| 2040|       92|      2917.5|          2908|
+|   2|     35| 2040|       93|      2562.5|          2565|
+|   2|     35| 2040|       94|      2137.5|          2158|
+|   2|     35| 2040|       95|      1640.0|          1746|
+|   2|     35| 2040|       96|      1107.0|          1228|
+|   2|     35| 2040|       97|       728.0|           762|
+|   2|     35| 2040|       98|       459.5|           512|
+|   2|     35| 2040|       99|       344.0|           291|
+|   2|     35| 2040|      100|       229.0|           267|
+|   2|     35| 2040|      101|       342.5|           335|
+
+
