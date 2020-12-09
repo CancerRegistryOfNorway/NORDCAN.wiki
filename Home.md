@@ -13,7 +13,6 @@ The NORDCAN data processing project contained in this repository is a joint coll
 **Developers**
 * Joonas Miettinen ([Finnish Cancer Registry](https://cancerregistry.fi/))
 * Sasha Pejicic ([Swedish Cancer Registry](https://www.socialstyrelsen.se/))
-* Olgeir Óskarsson ([Icelandic Cancer Registry](https://www.krabb.is/))
 * Huidong Tian ([Cancer registry of Norway](https://www.kreftregisteret.no/))
 * Bjarte Aagnes ([Cancer registry of Norway](https://www.kreftregisteret.no/))
 
