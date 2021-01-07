@@ -1,3 +1,7 @@
+# Making releases
+
+See https://github.com/CancerRegistryOfNorway/NORDCAN/blob/master/collect_nordcan_participant_instructions.R.
+
 # R package guidelines
 
 R package development can follow guidelines presented in https://r-pkgs.org/ unless otherwise specified in this document.
