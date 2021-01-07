@@ -1,4 +1,4 @@
-# R packages
+# R package guidelines
 
 R package development can follow guidelines presented in https://r-pkgs.org/ unless otherwise specified in this document.
 
@@ -10,7 +10,7 @@ R package development can follow guidelines presented in https://r-pkgs.org/ unl
 ## nordcanpreprocessing
 
 - applies metadata and utilities from **nordcancore** to verify and enrich nordcan (input) datasets such as `cancer_record_dataset`
-- contains solutions specific to preprocessing only, and not e.g. statistics computation
+- contains solutions specific to preprocessing, and not e.g. statistics computation
 - verification functions may be used in other packages that this package does not depend on
 
 ## nordcansurvival
@@ -21,9 +21,29 @@ R package development can follow guidelines presented in https://r-pkgs.org/ unl
 ## nordcanepistats
 
 - applies metadata and utilities from above nordcan packages to compute statistics
-- functions specific to statistics computation only
+- functions specific to statistics computation
 
-# R style guide
+# Documentation guidelines
+
+- all requirements must be documented (this is done primarily where datasets supplied by the user are described)
+- all objects, functions, commands, etc. made available to the user must be documented
+  + e.g. internal R package functions do not need to be documented, but can be if there's a special need for it; exported functions should be documented using the R-specific documentation system
+- all non-obvious statistical methods should be documented (or have a reference)
+  + e.g. instead of explaining how relative survival is computed just refer to publication where the method is presented
+  + e.g. simply counting rows does not really need explaining, whereas counting prevalent cases is more complicated and does need to be explained
+- because statistical methods need to be explained, also new datasets and columns formed based on the user-supplied datasets must be documented
+  + e.g. how the various exclusion rules in preprocessing were defined in code must be documented
+  + however, naturally any temporary, only internally used, short-term columns / datasets / other objects do not need to be documented
+
+# General code style guidelines
+
+We name nothing using CamelCase nor snail.case. Instead everything should be named using snake_case.
+
+Good: my_var, my_fun
+
+Bad: myvar, myfun, MyVar, MyFun, myVar, myFun, My_Var, My_Fun, etc.
+
+# R style guidelines
 
 We follow Google's R style guide (https://web.stanford.edu/class/cs109l/unrestricted/resources/google-style.html) with the exception that we name nothing using CamelCase nor snail.case but always use snake_case.
 
