@@ -50,6 +50,8 @@ New packages can be made if a new "theme" of functionalities is needed. Pre-exis
 
 We name nothing using CamelCase nor snail.case. Instead everything should be named using snake_case.
 
+In some languages different cases are used to identify different kinds of objects, e.g. classes may be written in CamelCase. However, neither R nor Stata rely on writing lots of classes, so we don't need that distinction.
+
 Good: my_var, my_fun
 
 Bad: myvar, myfun, MyVar, MyFun, myVar, myFun, My_Var, My_Fun, etc.
