@@ -141,6 +141,79 @@ my_fun <- function(x) {
 }
 ```
 
+Function arguments can have default values. A default value in an argument implies that it is optional (i.e. the function should do at least something with the default value). If an argument does not have a default, this implies that the argument is mandatory, and the user must consciously supply some value to it to use the function.
+```R
+my_fun <- function(arg1, arg2 = 2) {
+  arg1 + arg2
+}
+
+# default value should be easy to read. for more complex defaults, do this:
+my_fun <- function(arg1, arg2 = NULL) {
+  if (is.null(arg2)) {
+    # do something complex
+    arg2 <- 10^2
+  }
+  arg1 + arg2
+}
+# NULL default can also be used to communicate that something "extra"
+# can be done if it is non-NULL:
+my_fun <- function(arg1, arg2, arg3 = NULL) {
+  result <- arg1 + arg2
+  if (!is.null(arg3)) {
+    result <- result / arg3
+  }
+  result
+}
+```
+
+User-available functions can use the ellipsis `...` if needed. However, internal functions should avoid this, and instead additional arguments passed to other functions should be made explicit:
+
+```R
+user_available_fun <- function(x, ...) {
+  arg_list <- list(...)
+  arg_list[["x"]] <- x
+  result <- do.call(internal_fun_1, arg_list)
+  return(result)
+}
+
+internal_fun_2 <- function(x, internal_fun_1_arg_list = list(arg_2 = 1)) {
+  arg_list <- internal_fun_1_arg_list 
+  arg_list[["x"]] <- x
+  do.call(internal_fun_1, arg_list)
+}
+```
+
+User-available functions must do at least some basic assertions on its inputs. However, it is not necessary to have assertions that require heavier computation (such as inspecting the validity of all values in a dataset; instead it is usually enough to assert that the dataset has correct column names and types)
+
+```R
+user_available_fun <- function(x, ...) {
+  dbc::assert_is_data.table_with_required_names(x, required_names = some_names)
+  arg_list <- list(...)
+  arg_list[["x"]] <- x
+  result <- do.call(internal_fun_1, arg_list)
+  return(result)
+}
+```
+
+avoid using variables external to the function as much as humanly possible.
+this improves readability of the function and makes your function more
+general. of course you can use other functions inside your own without
+a worry.
+```R
+my_var <- 1
+my_fun <- function(x) x + my_var # bad
+my_fun <- function(x, y = my_var) x + y # good
+
+# - if you really need to use an external variable, consider writing a tiny
+#   retrieval function for fetching it. or at the very least name the external
+#   variable so clearly that there can be no mistake as to where its from.
+.__MY_SECRET_EXTERNAL_VARIABLE <- 1
+my_fun <- function(x) .__MY_SECRET_EXTERNAL_VARIABLE + x # OK-ish
+
+get_my_var <- function() 1
+my_fun <- function(x) get_my_var() + x # better
+```
+
 ## Specific to using data.tables
 
 ### Assignment
@@ -162,6 +235,7 @@ dt[["my_col"]] <- my_values
 dt$my_col <- my_values
 dt$my_col[dt$my_other_col == 1] <- conditional_value
 ```
+
 ### When function output is a data.table
 
 data.table has a quirk where a data.table output by a function should
