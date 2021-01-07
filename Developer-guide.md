@@ -22,10 +22,17 @@ R package development can follow guidelines presented in https://r-pkgs.org/ unl
 - functions specific to survival statistics computation only
 - may depend on other nordcan packages above but does not necessarily need to
 
+## basicepistats
+
+- basic epidemiological statistics functions in general form, i.e. they can be applied to any epidemiological dataset
+- must not depend on any nordcan package
+
 ## nordcanepistats
 
 - applies metadata and utilities from above nordcan packages to compute statistics
 - functions specific to statistics computation
+
+New packages can be made if a new "theme" of functionalities is needed. Pre-existing packages may also be split if a package becomes too diverse in its functionalities; e.g. perhaps if we end up with a large number of verification functions, they might live in their own package.
 
 # Documentation guidelines
 
