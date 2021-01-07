@@ -1,14 +1,41 @@
+# R packages
+
+R package development can follow guidelines presented in https://r-pkgs.org/ unless otherwise specified in this document.
+
+## nordcancore
+
+- all metadata concerning all nordcan (input) datasets such as `cancer_record_dataset` and their columns
+- general utilities not specific to some usage (not specific e.g. to computing statistics)
+
+## nordcanpreprocessing
+
+- applies metadata and utilities from **nordcancore** to verify and enrich nordcan (input) datasets such as `cancer_record_dataset`
+- contains solutions specific to preprocessing only, and not e.g. statistics computation
+- verification functions may be used in other packages that this package does not depend on
+
+## nordcansurvival
+
+- functions specific to survival statistics computation only
+- may depend on other nordcan packages above but does not necessarily need to
+
+## nordcanepistats
+
+- applies metadata and utilities from above nordcan packages to compute statistics
+- functions specific to statistics computation only
+
+# R style guide
+
 We follow Google's R style guide (https://web.stanford.edu/class/cs109l/unrestricted/resources/google-style.html) with the exception that we name nothing using CamelCase nor snail.case but always use snake_case.
 
-# General
+## General
 
-## Object names
+### Object names
 
 Good: my_var, my_fun
 
 Bad: myvar, myfun, MyVar, MyFun, myVar, myFun, My_Var, My_Fun, etc.
 
-## Object element names
+### Object element names
 
 Good: 
 ```R
@@ -22,7 +49,7 @@ my_list <- list(Elem1 = something, Elem2 = something_else)
 my_list <- list(My_Elem1 = something, My_Elem2 = something_else)
 ```
 
-## Assignment
+### Assignment
 
 Let's avoid `=` for assignment. If `<-` is used consistently for assignment
 then assignments are easy to identify in code (and easy to separate from
@@ -37,7 +64,7 @@ Bad:
 my_var = 1
 ```
 
-## If-else
+### If-else
 
 Be mindful of appropriate spacing and write if-else conditions on multiple lines.
 
@@ -62,7 +89,7 @@ my_var = "something else"
 }
 ```
 
-# Functions
+## Functions
 
 Refer to functions from other packages explicitly using `pkg::fun` instead of just `fun`.
 There are exceptions. You don't need to do that with e.g. data.table's `:=`, although
@@ -94,9 +121,9 @@ my_fun <- function(x) {
 }
 ```
 
-# Specific to using data.tables
+## Specific to using data.tables
 
-## Assignment
+### Assignment
 
 data.table has a different syntax for assignment to columns.
 Actually using the data.frame syntax for assignment can 
@@ -115,7 +142,7 @@ dt[["my_col"]] <- my_values
 dt$my_col <- my_values
 dt$my_col[dt$my_other_col == 1] <- conditional_value
 ```
-## When function output is a data.table
+### When function output is a data.table
 
 data.table has a quirk where a data.table output by a function should
 be returned as `dt[]` instead of `dt` to ensure printing will work.
