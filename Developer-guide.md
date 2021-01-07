@@ -183,11 +183,18 @@ internal_fun_2 <- function(x, internal_fun_1_arg_list = list(arg_2 = 1)) {
 }
 ```
 
-User-available functions must do at least some basic assertions on its inputs. However, it is not necessary to have assertions that require heavier computation (such as inspecting the validity of all values in a dataset; instead it is usually enough to assert that the dataset has correct column names and types)
+User-available functions must do at least some basic assertions on its inputs. However, it is not necessary to have assertions that require heavier computation (such as inspecting the validity of all values in a dataset; instead it is usually enough to assert that the dataset has correct column names and types). Internal functions can also have basic assertions. It is particularly important to assert the class of input arguments since R does not fix them in advance when the function is defined. The `dbc::assert_user_input_is_data.table_with_required_names` and `dbc::assert_prod_input_is_data.table_with_required_names` produce different error messages depending on whether the user has made a mistake or whether there is some programming mistake and are strongly recommended.
 
 ```R
 user_available_fun <- function(x, ...) {
-  dbc::assert_is_data.table_with_required_names(x, required_names = some_names)
+  dbc::assert_user_input_is_data.table_with_required_names(x, required_names = some_names)
+  arg_list <- list(...)
+  arg_list[["x"]] <- x
+  result <- do.call(internal_fun_1, arg_list)
+  return(result)
+}
+user_available_fun <- function(x, ...) {
+  dbc::assert_prod_input_is_data.table_with_required_names(x, required_names = some_names)
   arg_list <- list(...)
   arg_list[["x"]] <- x
   result <- do.call(internal_fun_1, arg_list)
@@ -226,6 +233,7 @@ Good:
 ```R
 dt[, "my_col" := my_values]
 dt[my_other_col == 1, "my_col" := conditional_value]
+dt[, "my_col" := NULL]
 ```
 
 Bad:
@@ -234,6 +242,8 @@ dt[, "my_col"] <- my_values
 dt[["my_col"]] <- my_values
 dt$my_col <- my_values
 dt$my_col[dt$my_other_col == 1] <- conditional_value
+dt[, "my_col"] <- NULL
+dt[["my_col"]] <- NULL
 ```
 
 ### When function output is a data.table
