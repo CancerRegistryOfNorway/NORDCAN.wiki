@@ -42,3 +42,6 @@ A leading letter (most often "C" or "D") is allowed for ICD10. Only numbers are 
 (*) Finland computes death counts by cancer site in-house using cancer records which are coded in ICD-O-3;
   Statistics Finland offers similar data under varying coding schemas and their data starts substantially
   later
+
+## Conversions between ICD6-9 and ICD10
+The NORDCAN R-modules contain a conversion between ICD6-9 and ICD10. 
