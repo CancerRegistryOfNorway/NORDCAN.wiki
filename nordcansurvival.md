@@ -17,10 +17,8 @@ National general population life-tables stratified by sex, year and age was used
 1. Five-year calendar periods: cohort/period
 2. Ten-year calendar periods: cohort/complet
 
+## References: 
 
-**References:**
-
-References:
 Stata stnet version version 1.0.8 2020-06-11
 
 https://www.pauldickman.com/software/stnet/stnet/
