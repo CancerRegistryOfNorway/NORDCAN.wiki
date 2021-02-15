@@ -1,6 +1,6 @@
-# nordcansurvival package
+# nordcan 9.0 survival package
 
-## Method
+## Methods
 
 
 **References:**
