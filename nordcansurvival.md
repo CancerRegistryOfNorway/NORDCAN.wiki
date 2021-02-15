@@ -1,14 +1,7 @@
 # nordcansurvival package
 
 ## Method
-28 January Plan A:  Age-standardised Ederer II (E2std), using Stata strs  
-28 January Plan B:  Pohar-Perme with Brenner individual weights (PP_iw), using Stata stnet
 
-Following the Oslo meeting, Bjarte Aagnes have consulted with Paul Lambert, Therese Andersson and Mark Rutherford  from the SURVMARK group about choice of methods.
-
-The NORDCAN secretariat prefers to use PP_iw for the beta-version of the NORDCAN survival. The PP_iw, using Brenner individual weighting, ensures faster delivery as it does not require aggregation over calendar time and age groups, which E2std does if any age group used for weighting does not have observations. 
-  
-**07 February Plan A:  Pohar-Perme with Brenner individual weights (PP_iw), using Stata stnet**
 
 **References:**
 
