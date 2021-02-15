@@ -1,4 +1,4 @@
-# Survival module
+#nordcansurvival package
 
 ## Method
 28 January Plan A:  Age-standardised Ederer II (E2std), using Stata strs  
