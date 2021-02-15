@@ -1,10 +1,8 @@
-# Functionality of the incidence module
+# Output
 
-The purpose of the incidence module is to use the file from the Preprocess Enrichment-module to make aggregated data about number of cases per year for each combination of region/country, sex, entity and 5-year age group. 
+The NORDCAN R/Stata creates the following output files: 
 
-## End result
-
-There should be these columns:
+## Incidence
 
 | ﻿Variable name 	| Description                                               	| How                                                                                                                              	|
 |-----------------	|-----------------------------------------------------------	|----------------------------------------------------------------------------------------------------------------------------------	|
