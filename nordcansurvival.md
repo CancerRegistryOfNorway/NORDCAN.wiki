@@ -4,11 +4,18 @@
 
 Age-standardised marginal relative survival was estimated using the Pohar Perme estimator. 
 
-Direct age-standardisation using the ICCS weights was performed by applying weights to individual observations (Brenner et al (2004)).  
+Age-standardisation using the ICCS weights was performed by applying weights to individual observations (Brenner et al (2004)).  
 
 The Stata program stnet was used for calculations. 
 
 National general population life-tables stratified by sex, year and age was used in calculation of expected survival. 
+
+## Age groups and weights
+
+## Definition of follow-ip
+
+1. Five-year calendar periods: cohort/period
+2. Ten-year calendar periods: cohort/complet
 
 
 **References:**
