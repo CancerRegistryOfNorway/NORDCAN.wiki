@@ -12,10 +12,10 @@ National general population life-tables stratified by sex, year and age was used
 
 ## Age groups and weights
 
-## Definition of follow-ip
+## Definition of follow-up
 
 1. Five-year calendar periods: cohort/period
-2. Ten-year calendar periods: cohort/complet
+2. Ten-year calendar periods: cohort/complete
 
 ## References: 
 
