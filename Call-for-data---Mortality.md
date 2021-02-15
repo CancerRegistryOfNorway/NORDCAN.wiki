@@ -44,4 +44,4 @@ A leading letter (most often "C" or "D") is allowed for ICD10. Only numbers are 
   later
 
 ## Conversions between ICD6-9 and ICD10
-The NORDCAN R-modules contain a conversion between ICD6-9 and ICD10. 
+The NORDCAN R-modules contain a conversion between ICD6-9 and ICD10, so this conversion is done automatically when running the program. 
