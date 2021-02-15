@@ -1,15 +1,31 @@
-# nordcan 9.0 survival package
+# nordcan 9.0 survival package DRAFT
 
 ## Methods
+
+Age-standardised marginal relative survival was estimated using the Pohar Perme estimator. 
+
+Direct age-standardisation using the ICCS weights was performed by applying weights to individual observations (Brenner et al (2004)).  
+
+The Stata program stnet was used for calculations. 
+
+National general population life-tables stratified by sex, year and age was used in calculation of expected survival. 
 
 
 **References:**
 
-http://pauldickman.com/software/stnet/stnet/
-Coviello, E., Seppä, K., Dickman, P. W., & Pokhrel, A. (2015). Estimating Net Survival using a Life-Table Approach. The Stata Journal, 15(1), 173–185. https://doi.org/10.1177/1536867X1501500111
+References:
+Stata stnet version version 1.0.8 2020-06-11
+https://www.pauldickman.com/software/stnet/stnet/
+Enzo Coviello, Karri Seppä, Paul W. Dickman, Arun Pokhrel, 2015.
+Estimating net survival using a life-table approach,
+The Stata Journal, StataCorp LP, vol. 15(1), pages 173-185.
+https://doi.org/10.1177%2F1536867X1501500111
 
-Pohar Perme M, Esteve J, Rachet B. Analysing population-based cancer survival - settling the controversies. BMC Cancer. 2016;16(1):933. doi: 10.1186/s12885-016-2967-9
+The age-standardisation method is described in the article
 
-Progress in cancer survival, mortality, and incidence in seven high-income countries 1995–2014 (ICBP SURVMARK-2): a population-based study. Lancet Oncol 2019; 20: 1493–505 
-https://www.thelancet.com/action/showPdf?pii=S1470-2045%2819%2930456-5 
+Mark J. Rutherford, Paul W.Dickman, EnzoCoviello, Paul C.Lambert, 2020.
+Estimation of age-standardized net survival, even when age-specific data are sparse
+https://doi.org/10.1016/j.canep.2020.101745
+An illustration of the age-standardisation method is available at https://www.pauldickman.com/software/strs/age_standardised_net_survival/	
+
 
