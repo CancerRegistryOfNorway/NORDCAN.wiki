@@ -1,11 +1,7 @@
 # nordcanpreprocessing package
-
 The main purpose of the nordcanpreprocessing package is to enrich the quality assured raw data file with information necessary for further steps in the data flow. 
 
-The enrich module partly depends on conversions and checks done in the [IARCcrgCheckTool](iacr.com.fr/index.php?option=com_content&view=article&id=72:iarccrgtools&catid=68&Itemid=445). 
-
-## End result
-The end result of the preprocess Enrich module is an enriched version of the raw data file extracted from each registry (see [Call for data - Incidence](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Call-for-data---Incidence)
+The package partly depends on conversions and checks done in the [IARCcrgCheckTool](iacr.com.fr/index.php?option=com_content&view=article&id=72:iarccrgtools&catid=68&Itemid=445). 
 
 ## Quality assurance done in the package
 The main purpose is to make sure that the raw data extracted from the registries contain all necessary variables, have the correct variable names and datatypes and only contain allowed values for each variable.
