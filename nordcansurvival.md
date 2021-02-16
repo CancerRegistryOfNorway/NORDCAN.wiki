@@ -1,4 +1,6 @@
-# nordcan 9.0 survival package DRAFT
+# nordcan 9.0 survival package 
+
+**DRAFT DO NOT CITE**
 
 ## Methods
 
@@ -12,10 +14,20 @@ National general population life-tables stratified by sex, year and age was used
 
 ## Age groups and weights
 
+1. Five-year calendar periods:  
+2. Ten-year calendar periods: 3-level agegroups and weights, combining lowest and highest groups 
+
+
 ## Definition of follow-up
 
 1. Five-year calendar periods: cohort/period
 2. Ten-year calendar periods: cohort/complete
+
+## Inclusion
+
+Set of predefine groups of entities
+1. Five-year calendar periods: minimum 30 patients alive at start with minimum 3 in any of the 5 age-groups used for weighting
+2. Ten-year calendar periods: minimum 30 patients alive at start with minimum 3 in any of the 3 age-groups used for weighting
 
 ## References: 
 
