@@ -18,7 +18,9 @@ The adjusted International Cancer Survival Standards (ICSS) used are described i
 
 1. ICSS 1  Young adults: 
 
-    1. Testis, Hodgkin lymphoma: 0-29 (31), 30-39 (21), 40–49 (13), 50–69 (20), 70–89 (15)
+    1. Testis, Hodgkin lymphoma: 
+    0-29 (31), 30-39 (21), 40–49 (13), 50–69 (20), 70–89 (15)
+    
     2. Acute leukemia: 0-29 (31), 30–49 (34), 50–69 (20), 70–79 (10), 80–89 (5)
 
 2. ICSS 2  Little age dependency  
