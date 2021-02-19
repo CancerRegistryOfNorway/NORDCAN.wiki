@@ -25,20 +25,13 @@ The adjusted International Cancer Survival Standards (ICSS) used are described i
     1. Bone: 0-29 (7), 30-39 (13), 40–49 (16), 50–69 (41), 70–89 (23)
     2. Melanoma, cervix, brain, thyroid, soft tissue: 0–49 (36), 50–59 (19), 60–69 (22), 70–79 (16), 80–89 (7)
 
-
 3. ICSS 3 Elderly
 
-    1. Other sites and summary groups: 0–49 (12), 50–59 (17), 60–69 (27), 70–79 (29), 80–89 (15)            
-
-  
-
-
- 
-
+    1. Other sites and summary groups: 0–49 (12), 50–59 (17), 60–69 (27), 70–79 (29), 80–89 (15)
+            
 ## Definition of follow-up
 
 *Cohort approach* for all but last five-year period for which the *period approach* was used.
-
 
 ## Inclusion
 
