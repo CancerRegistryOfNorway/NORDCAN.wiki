@@ -21,15 +21,15 @@ The adjusted International Cancer Survival Standards (ICSS) used are described i
     1. Testis, Hodgkin lymphoma: 0-29 (31), 30-39 (21), 40–49 (13), 50–69 (20), 70–89 (15)
     2. Acute leukemia: 0-29 (31), 30–49 (34), 50–69 (20), 70–79 (10), 80–89 (5)
 
-### ICSS 2  Little age dependency  
+2. ICSS 2  Little age dependency  
 
-	Bone: 0-29 (7), 30-39 (13), 40–49 (16), 50–69 (41), 70–89 (23)
-	Melanoma, cervix, brain, thyroid, soft tissue: 0–49 (36), 50–59 (19), 60–69 (22), 70–79 (16), 80–89 (7)
+    1. Bone: 0-29 (7), 30-39 (13), 40–49 (16), 50–69 (41), 70–89 (23)
+    2. Melanoma, cervix, brain, thyroid, soft tissue: 0–49 (36), 50–59 (19), 60–69 (22), 70–79 (16), 80–89 (7)
 
 
-### ICSS 3 Elderly
+3. ICSS 3 Elderly
 
-	Other sites and summary groups: 0–49 (12), 50–59 (17), 60–69 (27), 70–79 (29), 80–89 (15)            
+    1. Other sites and summary groups: 0–49 (12), 50–59 (17), 60–69 (27), 70–79 (29), 80–89 (15)            
 
   
 
