@@ -4,30 +4,26 @@
 
 ## Methods
 
-Age-standardised marginal relative survival was estimated using the Pohar Perme estimator. 
+Age-standardised relative survival was estimated using the Pohar Perme estimator. 
 
 Age-standardisation using the ICCS weights was performed by applying weights to individual observations (Brenner et al (2004)).  
 
-The Stata program stnet was used for calculations. 
-
 National general population life-tables stratified by sex, year and age was used in calculation of expected survival. 
 
-## Age groups and weights
+The Stata program stnet was used for calculations. 
 
-1. Five-year calendar periods:  
-2. Ten-year calendar periods: 3-level agegroups and weights, combining lowest and highest groups 
+## Age groups and weights
 
 
 ## Definition of follow-up
 
-1. Five-year calendar periods: cohort/period
-2. Ten-year calendar periods: cohort/complete
+Five-year calendar periods: cohort/period
+
 
 ## Inclusion
 
 Set of predefine groups of entities
 1. Five-year calendar periods: minimum 30 patients alive at start with minimum 3 in any of the 5 age-groups used for weighting
-2. Ten-year calendar periods: minimum 30 patients alive at start with minimum 3 in any of the 3 age-groups used for weighting
 
 ## References: 
 
