@@ -66,6 +66,8 @@ https://doi.org/10.1016/j.canep.2020.101745
 An illustration of the age-standardisation method is available at https://www.pauldickman.com/software/strs/age_standardised_net_survival/
 
 Gerda Engholm, Mette Gislum, Freddie Bray & Timo Hakulinen (2010) Trends in the survival of patients diagnosed with cancer in the Nordic countries 1964–2003 followed up to the end of 2006. Material and methods, Acta Oncologica, 49:5, 545-560, https://doi.org/10.3109/02841861003739322
+
+Hermann Brenner, Volker Arndt, Olaf Gefeller, Timo Hakulinen (2004) An alternative approach to age adjustment of cancer survival rates https://doi.org/10.1016/j.ejca.2004.07.007
 	
 
 
