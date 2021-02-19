@@ -1,8 +1,8 @@
-# nordcan 9.0 survival package 
+# nordcan 9.0 survival methods
 
 **DRAFT DO NOT CITE**
 
-## Methods
+## Estimation
 
 Age-standardised relative survival was estimated using the Pohar Perme estimator. 
 
