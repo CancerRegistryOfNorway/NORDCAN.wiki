@@ -6,7 +6,7 @@
 
 Age-standardised relative survival was estimated using the Pohar Perme estimator. 
 
-Age-standardisation using the ICCS weights was performed by applying weights to individual observations (Brenner et al (2004)).  
+Age-standardisation using the ICCS weights was performed by applying weights to individual observations (Brenner et al (2004), Rutherford et al (2020)).  
 
 National general population life-tables stratified by sex, year and age was used in calculation of expected survival. 
 
