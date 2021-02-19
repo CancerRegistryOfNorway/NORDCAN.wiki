@@ -4,11 +4,7 @@
 
 ## Estimation
 
-Age-standardised relative survival was estimated using the Pohar Perme estimator. 
-
-Age-standardisation using the ICCS weights was performed by applying weights to individual observations (Brenner et al (2004), Rutherford et al (2020)).  
-
-National general population life-tables stratified by sex, year and age was used in calculation of expected survival. 
+Age-standardised relative survival was estimated using the Pohar Perme estimator. Age-standardization was performed by weighting individual observations (Brenner 2004, Rutherford et al (2020)) using external weights as defined below. National general population life-tables stratified by sex, year and age was used in calculation of expected survival. 
 
 The Stata program stnet was used for calculations. 
 
@@ -35,11 +31,11 @@ The adjusted International Cancer Survival Standards (ICSS) used are described i
 
 ## Inclusion 
 
-    1. Set of predefine groups of entities
+    1. Set of predefined groups of entities
     2. Patients are included with first case of each group to be analysed
     3. DCO cases are not included. 
     4. Patients 90 year or older was excluded
-    5. Groups analysed if minimum 30 patients alive at start with minimum 3 in any of the 5 age-groups used for weighting
+    5. Groups analysed if minimum 30 patients alive at start with minimum 3 in any one of the 5 age-groups used for weighting
 
 ## References: 
 
