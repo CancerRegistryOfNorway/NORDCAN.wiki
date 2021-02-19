@@ -33,10 +33,13 @@ The adjusted International Cancer Survival Standards (ICSS) used are described i
 
 *Cohort approach* for all but last five-year period for which the *period approach* was used.
 
-## Inclusion
+## Inclusion 
 
-Set of predefine groups of entities
-1. Five-year calendar periods: minimum 30 patients alive at start with minimum 3 in any of the 5 age-groups used for weighting
+    1. Set of predefine groups of entities
+    2. Patients are included with first case of each group to be analysed
+    3. DCO cases are not included. 
+    4. Patients 90 year or older was excluded
+    5. Groups analysed if minimum 30 patients alive at start with minimum 3 in any of the 5 age-groups used for weighting
 
 ## References: 
 
