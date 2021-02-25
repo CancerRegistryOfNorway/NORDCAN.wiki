@@ -22,7 +22,6 @@ The NORDCAN data processing project contained in this repository is a joint coll
 * Charlotte Wessel Skovlund ([Danish Cancer Society](https://www.cancer.dk/international/))
 * Gerda Engholm ([Danish Cancer Society](https://www.cancer.dk/international/))
 * Anna Skog ([Cancer registry of Norway](https://www.kreftregisteret.no/))
-* Johanne Gulbrandsen ([Cancer registry of Norway](https://www.kreftregisteret.no/))
 
 **Project management**
 * Siri Larønningen ([Cancer registry of Norway](https://www.kreftregisteret.no/))
