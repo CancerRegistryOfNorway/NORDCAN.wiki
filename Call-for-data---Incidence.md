@@ -2,7 +2,9 @@
 The incidence call for data is the main cancer case dataset, and is used for both incidence, prevalence and survival. The call for data is made to be as similar as possible to the ENCR/JRC call for data. This is to make it easier to deliver data for both ANCR-projects and ENCR-projects. 
 
 ## Data to be extracted from each registry
-The raw data file should adhere to the following specification. The registries need to do some conversions themselves to ensure that the data fits the specification. The R-programs will handle exclusion of benign tumors, multiple tumors, basal cell carcinomas etc., so there is no need to manually exclude these if this is not already done in the source.
+The raw data file should adhere to the specification given below. The registries need to do some conversions themselves to ensure that the data fits the specification. The R-programs will handle exclusion of benign tumors, multiple tumors, basal cell carcinomas etc., so there is no need to manually exclude these if this is not already done in the source.
+
+If premalignant/benign tumors of the bladder/urinary tract and of the brain/CNS exist in the registry, these should be included in the raw data file. 
 
 ### Preparations 
 We recommend the following: 
