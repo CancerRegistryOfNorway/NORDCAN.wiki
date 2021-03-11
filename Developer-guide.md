@@ -282,4 +282,47 @@ my_fun <- function(x) {
 }
 ```
 
+# git guidelines version 0.1
+
+Committing is important skill. Commit early, commit often; every bugfix, feature, refactoring or reformatting should go into an own commit. Commit when finished a "logical part". 
+
+Don't
+
+* Don't commit code that doesn't work - **test before committing**.
+* Don't commit code you don't understand
+* Don't commit if other developers disagree
+
+
+## git commit message
+
+explain **what** and **why** (NOT how)
+
+example subject line: **[#32] bug: Correct infile argument to R survival_statistics()** 
+
+[tag of issue] label Subject line using IMPERATIVE, preferably <= 72 chars, can be longer if one sentence only  
+
+imperative test (If applied, this commit will ...) **Update getting started documentation**
+
+**Use body for longer explanation**. Write explain **what** and **why** (NOT how)  
+
+tags (to be reviewed and harmonized with labels used in github/gitlab):
+
+* feat: The new feature you're adding to a particular application
+* bug: A bug fix
+* chore: Regular code maintenance. 
+* refactor: Refactoring a specific section of the codebase
+* style: Feature and updates related to code styling
+* test: Everything related to testing
+* docs: Everything related to documentation
+
+
+
+
+
+
+
+
+
+
+
 
