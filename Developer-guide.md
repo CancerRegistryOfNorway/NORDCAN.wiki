@@ -292,7 +292,6 @@ Don't
 * Don't commit code you don't understand
 * Don't commit if other developers disagree
 
-
 ## git commit message
 
 explain **what** and **why** (NOT how)
