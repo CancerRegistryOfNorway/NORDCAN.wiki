@@ -41,7 +41,7 @@ The adjusted International Cancer Survival Standards (ICSS) used are described i
 
 Stata stnet version version 1.0.8 2020-06-11
 
-https://www.pauldickman.com/software/stnet/stnet/
+https://www.pauldickman.com/software/stnet/
 
 Enzo Coviello, Karri Seppä, Paul W. Dickman, Arun Pokhrel, 2015.
 Estimating net survival using a life-table approach,
