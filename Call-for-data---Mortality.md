@@ -17,6 +17,9 @@ ICD-codes have a maximum length of 4. If a 5th digit exists in old ICD-codes, th
 Special characters in codes, like "-", "." or ";" also needs to be removed, i.e. "140-0" must be changed to "1400".  
 A leading letter (most often "C" or "D") is allowed for ICD10. Only numbers are allowed for ICD6-ICD9.  
 
+## Recommendations
+Deaths with missing information on region should be included in the country total, that is: given the country code as regional code (see [Region](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Specification-Regions)).
+
 # Data to be extracted:
 | ﻿Variable name | Variable description | Format/Size | Coding |
 |------------------|--------------------------------------------------------------------------------------|-------------|---------------------------------------|
