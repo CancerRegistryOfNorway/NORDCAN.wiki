@@ -16,7 +16,7 @@ There are no rules for filename. Examples in instructions use the name **nationa
 | ------------- | ------------- |
 | year | calendar year  |
 | sex   | 1 = Male , 2 = Female |
-| age  | age (at least years 0-90) |
+| age  | age (at least years 0-99) |
 | prob  | conditional probability for surviving one year |
 
 Data Sorted by: year  sex  age
