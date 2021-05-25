@@ -12,6 +12,7 @@ The prepared file needs to be in a format that can be read into R.
 There are no rules for filename. Examples in instructions use the name **national_population_life_table**.  
 
 **Variable naming:**        
+
 | Variable name  | Variable label/explanation |
 | ------------- | ------------- |
 | year | calendar year  |
