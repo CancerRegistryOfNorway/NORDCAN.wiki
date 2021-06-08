@@ -24,6 +24,8 @@ The adjusted International Cancer Survival Standards (ICSS) used are described i
 3. ICSS 3 Elderly
 
     1. Other sites and summary groups: 0–49 (12), 50–59 (17), 60–69 (27), 70–79 (29), 80–89 (15)
+
+For analysis on 10-year calendar periods the weights for the age groups above was collapsed to three levels by first combining the two youngest age-groups, second combining the two oldest age-groups.
             
 ## Inclusion 
 
@@ -42,7 +44,8 @@ The adjusted International Cancer Survival Standards (ICSS) used are described i
 
    1. Ten-year calendar periods:
 
-   1.1 5-year survival: cohort approach* for all but last five-year period for which the *complet approach* was used.
+   1.1 5-year survival: cohort approach* for all but last 10-year period for which the *complete approach* was used.
+
    1.2 10-year survival: cohort approach* for all but last ten-year period for which the *XXX approach* was used.
 
 
