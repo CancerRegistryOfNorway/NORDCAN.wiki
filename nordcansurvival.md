@@ -25,17 +25,27 @@ The adjusted International Cancer Survival Standards (ICSS) used are described i
 
     1. Other sites and summary groups: 0–49 (12), 50–59 (17), 60–69 (27), 70–79 (29), 80–89 (15)
             
-## Definition of follow-up
-
-*Cohort approach* for all but last five-year period for which the *period approach* was used.
-
 ## Inclusion 
 
     1. Set of predefined groups of entities
-    2. Patients are included with first case of each group to be analysed
-    3. DCO cases are not included. 
+    2. Patients are included with first case of each entity group to be analysed
+    3. DCO cases are not included 
     4. Patients 90 year or older was excluded
-    5. Groups analysed if minimum 30 patients alive at start with minimum 3 in any one of the 5 age-groups used for weighting
+    5. Groups are analysed if minimum 30 patients alive at start with minimum 3 in any one of age-groups used for weighting
+
+## Definition of follow-up ( Currently been updated)
+
+   1. Five-year calendar periods:
+
+   1.1 5-year survival: cohort approach* for all but last five-year period for which the *period approach* was used.
+   1.2 10-year survival: cohort approach* for all but last ten-year period for which the *complete approach* was used.
+
+   1. Ten-year calendar periods:
+
+   1.1 5-year survival: cohort approach* for all but last five-year period for which the *complet approach* was used.
+   1.2 10-year survival: cohort approach* for all but last ten-year period for which the *XXX approach* was used.
+
+
 
 ## References: 
 
