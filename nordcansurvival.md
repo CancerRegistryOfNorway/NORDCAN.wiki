@@ -2,7 +2,7 @@
 
 ## Estimation
 
-Age-standardised relative survival was estimated using the Pohar Perme estimator. Age-standardisation was performed by weighting individual observations (Brenner 2004, Rutherford et al (2020)) using external weights as defined below. National general population life-tables stratified by sex, year and age was used in calculation of expected survival. 
+Age-standardised relative survival was estimated using the Pohar Perme estimator. Age-standardisation was performed by weighting individual observations (Brenner 2004, Rutherford et al (2020)) using external weights as defined below. National general population life-tables stratified by sex, year and age were used in the calculation of expected survival. 
 
 The Stata program stnet was used for calculations. 
 
