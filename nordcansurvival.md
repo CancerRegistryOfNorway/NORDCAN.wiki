@@ -1,7 +1,5 @@
 # nordcan 9.1 survival methods
 
-**DRAFT DO NOT CITE**
-
 ## Estimation
 
 Age-standardised relative survival was estimated using the Pohar Perme estimator. Age-standardization was performed by weighting individual observations (Brenner 2004, Rutherford et al (2020)) using external weights as defined below. National general population life-tables stratified by sex, year and age was used in calculation of expected survival. 
