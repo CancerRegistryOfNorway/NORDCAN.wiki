@@ -37,18 +37,15 @@ For analysis using 10-year calendar periods the weights for the five-level age g
 
 ## Definition of follow-up ( WARNING: currently being updated 08 june)
 
-   1. Five-year calendar periods:
+### Five-year calendar periods:
 
-   1.1 5-year survival: cohort approach* for all but last five-year period for which the *period approach* was used.
-   1.2 10-year survival: cohort approach* for all but last ten-year period for which the *complete approach* was used.
+1. 5-year survival: cohort approach* for all but last five-year period for which the *period approach* was used.
+2. 10-year survival: cohort approach* for all but last ten-year period for which the *complete approach* was used.
 
-   1. Ten-year calendar periods:
+### Ten-year calendar periods:
 
-   1.1 5-year survival: cohort approach* for all but last 10-year period for which the *complete approach* was used.
-
-   1.2 10-year survival: cohort approach* for all but last ten-year period for which the *XXX approach* was used.
-
-
+1. 5-year survival: cohort approach* for all but last 10-year period for which the *complete approach* was used.
+2. 10-year survival: cohort approach* for all but last ten-year period for which the *XXX approach* was used.
 
 ## References: 
 
