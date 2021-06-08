@@ -40,7 +40,7 @@ For analysis using 10-year calendar periods the weights for the five-level age g
 ### Five-year calendar periods:
 
 1. 5-year survival: cohort approach* for all but last five-year period for which the *period approach* was used.
-2. 10-year survival: cohort approach* for all but last ten-year period for which the *complete approach* was used.
+2. 10-year survival: cohort approach* for all but last ten-years for which the *complete approach* was used.
 
 ### Ten-year calendar periods:
 
