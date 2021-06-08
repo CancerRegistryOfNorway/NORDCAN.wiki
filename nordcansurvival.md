@@ -33,7 +33,7 @@ The adjusted International Cancer Survival Standards (ICSS) used are described i
     4. Patients 90 year or older was excluded
     5. Groups are analysed if minimum 30 patients alive at start with minimum 3 in any one of age-groups used for weighting
 
-## Definition of follow-up ( Currently been updated)
+## Definition of follow-up ( WARNING: currently being updated 08 june)
 
    1. Five-year calendar periods:
 
