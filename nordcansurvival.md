@@ -33,7 +33,7 @@ For analysis using 10-year calendar periods the weights for the five-level age g
     4. Patients 90 year or older was excluded
     5. Groups are analysed if minimum 30 patients alive at start with minimum 3 in any one of age-groups used for weighting
 
-## Definition of follow-up ( WARNING: currently being updated 08 june)
+## Definition of follow-up  
 
 ### Five-year calendar periods:
 
