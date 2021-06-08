@@ -23,7 +23,7 @@ The adjusted International Cancer Survival Standards (ICSS) used are described i
 
     1. Other sites and summary groups: 0–49 (12), 50–59 (17), 60–69 (27), 70–79 (29), 80–89 (15)
 
-For analyses using 10-year calendar periods the weights for the five-level age groups above were collapsed to three levels by; first combining the two youngest age-groups, second combining the two oldest age-groups.
+For analyses using 10-year calendar periods the weights for the five-level age groups above were collapsed to three levels by: first combining the two youngest age-groups, second combining the two oldest age-groups.
             
 ## Inclusion 
 
