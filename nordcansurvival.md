@@ -30,7 +30,7 @@ For analyses using 10-year calendar periods the weights for the five-level age g
     1. Set of predefined groups of entities
     2. Patients are included with first case of each entity group to be analysed
     3. DCO cases are not included 
-    4. Patients 90 year or older was excluded
+    4. Patients 90 years or older are excluded
     5. Groups are analysed if minimum 30 patients alive at start with minimum 3 in any one of age-groups used for weighting
 
 ## Definition of follow-up  
