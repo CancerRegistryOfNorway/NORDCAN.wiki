@@ -26,13 +26,7 @@
 | 21                | 90+                   |
 
 ## Survival
-|Value |Any site grouping <br>(agr_all_ages)|Bone, Hodgkin and testis <br>(agr_bone)|Other (agr_other) <br>All sites (agr_all_sites)|
-|------|-----------------|------------------------|-------------|
-|0     |0-89             |                        |             |
-|      |                 |                        |             |
-|1     |                 |0-29                    |0-29         |
-|2     |                 |30-39                   |30-49        |
-|3     |                 |40-49                   |50-69        |
-|4     |                 |50-69                   |70-79        |
-|5     |                 |70-89                   |80-89        |
-|6     |                 |90+                     |90+          |
+
+see https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/nordcansurvival
+
+
