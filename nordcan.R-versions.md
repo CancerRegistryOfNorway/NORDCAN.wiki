@@ -3,7 +3,7 @@
 ## nordcan_9.0_1.0
 **Released:** November 27th, 2020.
 
-## nordcan_9.1-1.1
+## nordcan_9.1_1.1
 **Released:** May 28th, 2021.
 
 **Changes from previous version:**
