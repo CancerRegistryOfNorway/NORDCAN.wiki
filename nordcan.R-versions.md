@@ -14,4 +14,5 @@
 * There has been a small change in the conversion of ICD9 = 154. It was previously mapped to C21 and grouped with the entity “Other specified cancers” but is now mapped to C20 and included in the rectal cancer and colorectal cancer entities. 
 * Cancer cases and cancer deaths without place of residence (impossible to put in a specific region) should, according to the call for data, be coded with top region (country code) in the raw data. In the previous version, these cases were not included in the total numbers of the country. They are included now, so the total count for the whole country is slightly higher than the sum of the count for the regions, and will also give slightly higher numbers when comparing with the previous version. 
 
-
+## nordcan_9.2_1.2
+**Released:** xx, 2022.
