@@ -24,25 +24,23 @@ Example: A50 = String variable, allowing maximum 50 characters/numbers.
 For predictions in NORDCAN, population projections are needed. They can be obtained from the national statistics bureaus. All projections contains a high growth projection, a main projection and a low growth projection. We use the main (medium) projection in NORDCAN. 
 
 Projections should have the same data format as the population file, but have 1-year age groups for each year and sex instead of 5-year age groups. 
-NORDPRED uses 5 x 5-year periods for predictions, so 25 years of population predictions is ideal. It might be - if it is not possible to deliver 25 years - that the program can run on 20 years, just filling out '0' in the last period. Midyear population is the most important for the population projections. 
-
-The agegroup column should start from 1 and have at least age groups 1-101, where age group 101 is for ages 100+.
+NORDPRED uses 5 x 5-year periods for predictions, so 25 years of population predictions is ideal. It might be - if it is not possible to deliver 25 years - that the program can run on 20 years, just filling out '0' in the last period. Midyear population is the most important for the population projections, so this is what we ask you to deliver in this file. 
 
 The first year in this table should be the one after the last year in the population size table.
+Population for all ages should be included. 
+Population for the whole country and for each region must be included. 
 
-This table would look like something like this:
+This table must look like like this:
 
-| sex| region| year| agegroup| pop_midyear| pop_endofyear|
-|---:|------:|----:|--------:|-----------:|-------------:|
-|   2|     35| 2040|       92|      2917.5|          2908|
-|   2|     35| 2040|       93|      2562.5|          2565|
-|   2|     35| 2040|       94|      2137.5|          2158|
-|   2|     35| 2040|       95|      1640.0|          1746|
-|   2|     35| 2040|       96|      1107.0|          1228|
-|   2|     35| 2040|       97|       728.0|           762|
-|   2|     35| 2040|       98|       459.5|           512|
-|   2|     35| 2040|       99|       344.0|           291|
-|   2|     35| 2040|      100|       229.0|           267|
-|   2|     35| 2040|      101|       342.5|           335|
-
-
+| year| sex| age| region| pop_midyear|
+|----:|---:|---:|------:|-----------:|
+| 2030|   1|  10|     50|      2917.5|
+| 2030|   1|  10|     51|      2918.5|
+| 2030|   1|  10|     52|      2916.0|
+| 2030|   1|  10|     53|      2920.5|
+| 2030|   1|  10|     54|      2911.5|
+| 2030|   2|  10|     50|      2966.0|
+| 2030|   2|  10|     51|      2945.5|
+| 2030|   2|  10|     52|      2916.5|
+| 2030|   2|  10|     53|      2999.0|
+| 2030|   2|  10|     54|      2900.5|
