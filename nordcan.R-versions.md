@@ -1,7 +1,9 @@
-# nordcan.R-versions and changes between versions
+# nordcan.R-versions
 
 ## nordcan_9.0_1.0
 **Released:** November 27th, 2020.
+
+First version to serve NORDCAN 2.0. Several updates on both entities and methods. 
 
 ## nordcan_9.1_1.1
 **Released:** May 28th, 2021.
@@ -15,4 +17,12 @@
 * Cancer cases and cancer deaths without place of residence (impossible to put in a specific region) should, according to the call for data, be coded with top region (country code) in the raw data. In the previous version, these cases were not included in the total numbers of the country. They are included now, so the total count for the whole country is slightly higher than the sum of the count for the regions, and will also give slightly higher numbers when comparing with the previous version. 
 
 ## nordcan_9.2_1.2
-**Released:** xx, 2022.
+**Released:** April 8th, 2022.
+
+**Changes from previous version:**
+* General updates to packages and script to keep it up-to-date
+* Removed entity 431-456, as these were not used and the NORDCAN-group did not want to keep these
+* Added entity 105 - Anus and anal canal and entity 400 - Leukaemias
+* Added survival for entity 105 and 400, as well as for entity 227 - Vulva
+* Added '6' (pseudomyxoma) as a valid value for the variable "beh" (behavior)
+* Added the inclusion of the population projection file to the zip-file to be sent to IARC, and updated the description on format and valid columns for this file
