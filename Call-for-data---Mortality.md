@@ -48,3 +48,4 @@ Deaths with missing information on region should be included in the country tota
 
 ## Conversions between ICD6-9 and ICD10
 The NORDCAN R-modules contain a conversion between ICD6-9 and ICD10, so this conversion is done automatically when running the program. 
+The conversion file can be made available for those who are interested in this - contact sla@kreftregisteret.no. 
