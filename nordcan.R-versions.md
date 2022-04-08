@@ -25,4 +25,4 @@ First version to serve NORDCAN 2.0. Several updates on both entities and methods
 * Added entity 105 - Anus and anal canal and entity 400 - Leukaemias
 * Added survival for entity 105 and 400, as well as for entity 227 - Vulva
 * Added '6' (pseudomyxoma) as a valid value for the variable "beh" (behavior)
-* Added the inclusion of the population projection file to the zip-file to be sent to IARC, and updated the description on format and valid columns for this file
+* Added the validation and inclusion of the population projection file to the zip-file to be sent to IARC, and updated the description on format and valid columns for this file
