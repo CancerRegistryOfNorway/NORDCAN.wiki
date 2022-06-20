@@ -23,15 +23,12 @@ Example: A50 = String variable, allowing maximum 50 characters/numbers.
 ## Population projections
 For predictions in NORDCAN, population projections are needed. They can be obtained from the national statistics bureaus. All projections contains a high growth projection, a main projection and a low growth projection. We use the main (medium) projection in NORDCAN. 
 
-Projections have almost the same data format as the population file, but have 1-year age groups for each year and sex instead of 5-year age groups. 
-
-NORDPRED uses 5 x 5-year periods for predictions, so 25 years of population predictions is ideal. Minimum prediction year should be last year predicted + 6 years, so if predicting until 2040, it should be population projection until 2046. 
-
-Midyear population is the most important for the population projections, so this is what we ask you to deliver in this file. 
-
-The first year in this table should be the one after the last year in the population size table.  
-Population for all ages should be included.   
-Population for the whole country and for each region must be included.   
+* Projections have almost the same data format as the population file, but have 1-year age groups for each year and sex instead of 5-year age groups. 
+* NORDPRED uses 5 x 5-year periods for predictions, so 25 years of population predictions is ideal. Minimum prediction year should be last year predicted + 6 years, so if predicting until 2040, it should be population projection until 2046. 
+* Midyear population is the most important for the population projections, so this is what we ask you to deliver in this file. 
+* The first year in this table should be the one after the last year in the population size table.  
+* Population for all ages should be included.   
+* Population for the whole country and for each region must be included.   
 
 This table must look like like this:
 
