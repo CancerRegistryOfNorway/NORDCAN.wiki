@@ -9,4 +9,4 @@ For mortality, ICD10-codes for earlier years (before ICD10 was used) is converte
 
 An overview of the entities can be found at https://metadata.kreftregisteret.no/variables/detail/814?tabIndex=4
 
-Please contact the secretariat at sla@kreftregisteret.no for information if you need details on changes to entities between versions. You can also find some information here: https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/nordcan.R-versions
+Please contact the NRODCAN secretariat at sla@kreftregisteret.no for information if you need details on changes to entities between versions. You can also find some information here: https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/nordcan.R-versions
