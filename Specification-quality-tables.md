@@ -5,7 +5,7 @@ The aim of the quality tables is to give information on number of included/exclu
 ### General overview table
 Filename: nordcan_statistics_incidence_quality_general_for_[country]_by_sex_entity_period_5_region
 
-| column heading|description|calculation|
+| column heading | description | calculation |
 | ----|----|----|----|
 | sex|Sex|Use variable sex|
 | period_5|5-year diagnostic period|Use variable period|
