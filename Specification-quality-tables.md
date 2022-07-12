@@ -7,7 +7,7 @@ Filename: nordcan_statistics_incidence_quality_general_for_[country]_by_sex_enti
 
 | column heading | description | calculation |
 | ----|----|----|
-| *sex*|Sex|Use variable sex|
+| _sex_|Sex|Use variable sex|
 | period_5|5-year diagnostic period|Use variable period|
 | entity|Cancer site/entity|Use variables entity_level_30, entity_level_20, entity_level_13, entity_level_12, entity_level_11, entity_level_10|
 | region|Regional place of residence|Use variable region|
