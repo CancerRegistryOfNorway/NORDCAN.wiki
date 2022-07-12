@@ -45,7 +45,7 @@ Filename: nordcan_statistics_survival_quality_for_[country]_by_sex_entity_period
 | **entity**|Cancer site/entity|Use variables entity_level_30, entity_level_20, entity_level_13, entity_level_12, entity_level_11, entity_level_10|
 |**no_inc_cases**|Total number of included cases in incidence|Count number of cases with value '0' in "excl_imp_total" in the cancer_record_count_dataset|
 |**no_surv_cases**|Total number of cases included in survival calculations|Must be taken from the survival file in Stata|
-|**percentage_incldued_survial**|Percentage cases included in survival|no_surv_cases divided by no_inc_cases|
+|**percentage_included_survial**|Percentage cases included in survival|no_surv_cases divided by no_inc_cases|
 |**age90**|Percentage excluded from survival due to being 90 years or older at time of diagnosis|Count cases with excl_surv_age = 1 in cancer_record_count_dataset|
 |**dco**|Percentage excluded from survival due to being a death certificate only-case|Count cases with excl_surv_dco = 1 in cancer_record_count_dataset|
 |**autopsy**|Percentage excluded from survival due to being an incidental finding at autopsy|Count cases with excl_surv_autopsy = 1 in cancer_record_count_dataset|
