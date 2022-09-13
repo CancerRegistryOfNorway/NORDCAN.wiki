@@ -1,4 +1,4 @@
-# nordcan 9.1 survival methods
+# nordcan survival methods
 
 ## Estimation
 
