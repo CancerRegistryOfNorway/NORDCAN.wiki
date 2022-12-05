@@ -28,3 +28,8 @@ First version to serve NORDCAN 2.0. Several updates on both entities and methods
  * Added survival for entity 105 and 400, as well as for entity 227 - Vulva
  * Added '6' (pseudomyxoma) as a valid value for the variable "beh" (behavior)
  * Added the validation and inclusion of the population projection file to the zip-file to be sent to IARC, and updated the description on format and valid columns for this file
+
+## nordcan_9.3_1.3
+**Released:** in progress...
+
+* Removed C94.6 from entity 400 (Leukaemias)
