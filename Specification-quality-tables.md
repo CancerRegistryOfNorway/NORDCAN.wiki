@@ -13,7 +13,7 @@ Filename: nordcan_statistics_incidence_quality_general_for_[country]_by_sex_enti
 | **region**|Regional place of residence|Use variable region|
 | **no_inc_cases**|Number of included cancer cases|Count number of cases with value '0' in "excl_imp_total" in the cancer_record_count_dataset|
 | **no_deaths**|Number of included cancer deaths|Count number of deaths in the cancer_death_count_dataset|
-| **mv**|Percentage cancer cases morphologically verified|Percentage of included cases (excl_imp_total = 0) with bod = 4, 5, 6 or 7 in the cancer_record_count_dataset|
+| **mv**|Percentage cancer cases morphologically verified|Percentage of included cases (excl_imp_total = 0) with bod = 5, 6 or 7 in the cancer_record_count_dataset|
 | **dco**|Percentage cancer cases based on death certificate only|Percentage of included cases (excl_imp_total = 0) with bod = 0 in the cancer_record_count_dataset|
 | **mi**|Mortality to incidence ratio|Calculate the ratio between number of cancer deaths and number of cancer cases (divide mortality with incidence)|
 
