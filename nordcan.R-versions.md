@@ -34,3 +34,4 @@ First version to serve NORDCAN 2.0. Several updates on both entities and methods
 
 * Removed C94.6 from entity 400 (Leukaemias)
 * Added age specific survival
+* Added quality tables for incidence/mortality/prevalence
