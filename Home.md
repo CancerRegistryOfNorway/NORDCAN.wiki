@@ -22,6 +22,7 @@ The NORDCAN data processing project contained in this repository is a joint coll
 * Simon Mathis Kønig ([Danish Cancer Society](https://www.cancer.dk/international/))
 * Gerda Engholm ([Danish Cancer Society](https://www.cancer.dk/international/))
 * Anna Skog ([Cancer registry of Norway](https://www.kreftregisteret.no/))
+* Elinbórg Olafsdóttir ([Icelandic Cancer Registry](https://www.krabb.is/rannsoknasetur/en))
 
 **Project management**
 * Siri Larønningen ([Cancer registry of Norway](https://www.kreftregisteret.no/))
