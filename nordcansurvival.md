@@ -8,7 +8,10 @@ The Stata program stnet was used for calculations.
 
 ## Age groups and weights
 
-The adjusted International Cancer Survival Standards (ICSS) used are described in *Trends in the survival of patients diagnosed with cancer in the Nordic countries 1964–2003 followed up to the end of 2006. Material and methods.* 
+The adjusted International Cancer Survival Standards (ICSS) used are described in *Trends in the survival of patients diagnosed with cancer in the Nordic countries 1964–2003 followed up to the end of 2006. Material and methods.*
+
+WARNING:
+In Engholm et al (2010), "ICSS 1 Elderly" was named "ICSS 3 Elderly" and "ICSS 3 Young adults" named "ICSS 1 Young adults" in contrast to the original ICSS terms used in Corazziari et al (2004). In NORDCAN we use the naming from the original article: ICCS 1 Elderly (Standard 1), ICSS 2 Little age dependency (Standard 2) and ICSS 3 Young adults (Standard 3). 
 
 1. ICSS 1 Elderly
 
