@@ -1,12 +1,12 @@
 # nordcan.R-versions
 
 ## nordcan_9.0_1.0
-**Released:** November 27th, 2020.
+**Released:** November 27th, 2020
 
 First version to serve NORDCAN 2.0. Several updates on both entities and methods. 
 
 ## nordcan_9.1_1.1
-**Released:** May 28th, 2021.
+**Released:** May 28th, 2021
 
 **Changes from previous version:**
 
@@ -18,7 +18,7 @@ First version to serve NORDCAN 2.0. Several updates on both entities and methods
  * Cancer cases and cancer deaths without place of residence (impossible to put in a specific region) should, according to the call for data, be coded with top region (country code) in the raw data. In the previous version, these cases were not included in the total numbers of the country. They are included now, so the total count for the whole country is slightly higher than the sum of the count for the regions, and will also give slightly higher numbers when comparing with the previous version. 
 
 ## nordcan_9.2_1.2
-**Released:** April 8th, 2022.
+**Released:** April 8th, 2022
 
 **Changes from previous version:**
 
