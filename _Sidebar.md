@@ -1,0 +1,21 @@
+## age-groups and weights
+
+For analysis of five years calendar periods, age is grouped into five levels. Three five-level age classifications
+are used (Ⅰ.-Ⅲ.) for different cancer entities. 
+
+To provide estimates for smaller groups, analysis is also done using 10 years calendar periods. Then,
+the age classifications and weights are collapsed from five to three levels. The grouping is done to make the three level
+weights as equal as possible, and parentheses is used to show which weights are grouped.      
+
+### Table of age-groups and weights
+
+| | |  | | | description 
+|--:|--:|--:| --:|--:|:--| 
+|0–49| 50–59| 60–69| 70–79| 80–89|Ⅰ. age classification|
+|(&nbsp; .12|   .17 &nbsp;)|  .27 |(&nbsp; .29|   .15 &nbsp; )|&nbsp;&nbsp;&nbsp;Elderly. Most sites and summary groups.|
+| .36 | (&nbsp;.19  | .22&nbsp;) |(&nbsp;.16 |.07&nbsp;) | &nbsp;&nbsp;&nbsp; Little age dependency. Melanoma, cervix, brain, thyroid, soft tissue. 
+|0–29 |30–39 |40–49 |50–69| 70–89|Ⅱ. age classification|
+|(&nbsp;.07 |  .13|   .16&nbsp;) | .41|   .23 | &nbsp;&nbsp;&nbsp; Little age dependency. Bone. 
+|.31  |(&nbsp;.21 |  .13&nbsp;)| (&nbsp;.20| .15&nbsp;) | &nbsp;&nbsp;&nbsp; Young adults. Testis, Hodgkin lymphoma.
+|0–29 |30–49| 50–69| 70–79| 80–89| Ⅲ. age classification| 
+| .31 |   .34 |  (&nbsp;.20 |   .10 |   .05&nbsp;) | &nbsp;&nbsp;&nbsp; Young adults. Acute leukemia.
