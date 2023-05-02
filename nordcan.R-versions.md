@@ -30,7 +30,7 @@ First version to serve NORDCAN 2.0. Several updates on both entities and methods
  * Added the validation and inclusion of the population projection file to the zip-file to be sent to IARC, and updated the description on format and valid columns for this file
 
 ## nordcan_9.3_1.3
-**Released:** April 28th, 2023
+**Released:** May 3rd, 2023
 
 * Removed C94.6 from entity 400 (Leukaemias)
 * Added age specific survival
