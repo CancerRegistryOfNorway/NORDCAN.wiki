@@ -32,6 +32,7 @@ First version to serve NORDCAN 2.0. Several updates on both entities and methods
 ## nordcan_9.3_1.3
 **Released:** May 3rd, 2023
 
+* General updates to packages and script to keep it up-to-date
 * Removed C94.6 from entity 400 (Leukaemias)
 * Added age specific survival
 * Added quality tables for incidence/mortality/prevalence
