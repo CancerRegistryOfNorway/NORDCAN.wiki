@@ -18,4 +18,4 @@ The same age groups are used for both age-standardised and age specific analysis
 |(&nbsp; .07 |  .13|   .16 &nbsp;) | .41|   .23 | &nbsp;&nbsp;&nbsp; Little age dependency. Bone. 
 |.31  |(&nbsp; .21 |  .13 &nbsp;)| (&nbsp; .20| .15 &nbsp;) | &nbsp;&nbsp;&nbsp; Young adults. Testis, Hodgkin lymphoma.
 |0–29 |30–49| 50–69| 70–79| 80–89| Ⅲ. age classification| 
-| .31 |   .34 |  (&nbsp; .20 |   .10 |   .05 &nbsp;) | &nbsp;&nbsp;&nbsp; Young adults. Acute leukemia.
+| .31 |   .34 |  (&nbsp; .20 |   .10 |   .05 &nbsp;) | &nbsp;&nbsp;&nbsp; Young adults. Acute lymphatic leukaemias (ALL).
