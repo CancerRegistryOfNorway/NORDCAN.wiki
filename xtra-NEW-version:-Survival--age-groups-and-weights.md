@@ -1,11 +1,11 @@
 ## age-groups and weights
 
-For analysis of five years calendar periods, age is grouped into five levels. Three five-level age classifications
-are used (Ⅰ.-Ⅲ.) for different cancer entities. 
+For analysis of five-year calendar periods, age is grouped into five levels. Three five-level age classifications
+are used (Ⅰ.-Ⅲ.) for different cancer entities.
 
-To provide estimates for smaller groups, analysis is also done using 10 years calendar periods. Then,
-the age classifications and weights are collapsed from five to three levels. The grouping is done to make the three level
-weights as equal as possible, and parentheses is used to show which weights are grouped.      
+To provide estimates for smaller groups, analysis is also done using ten-year calendar periods. Then, the age classifications and weights are collapsed from five to three levels. The grouping into three levels try to make the three level weights as equal as possible, In the table below parentheses is used to show which weights are grouped. 
+
+The same age-groups are used for both age-standardised and age specific analysis.      
 
 ### Table of age-groups and weights
 
