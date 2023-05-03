@@ -5,7 +5,7 @@ are used for different groups of cancer entities.
 
 To provide estimates for smaller groups, analysis is also performed using _ten-year calendar periods_. Then, the age classifications and weights are collapsed from five to three levels. The grouping into three levels try to make the three level weights as equal as possible. In the table below parentheses are used to show which weights are grouped. 
 
-The same age groups are used for both age-standardised and age specific analysis.      
+The same age groups are used for both age-standardised and age-specific analysis.      
 
 ## Table of age-groups and weights
 
