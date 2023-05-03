@@ -1,4 +1,4 @@
-# age groups and weights
+# Age groups and weights
 
 For analysis of five-year calendar periods, age is grouped into five levels. Three five-level age classifications (Ⅰ–Ⅲ) 
 are used for different groups of cancer entities.
