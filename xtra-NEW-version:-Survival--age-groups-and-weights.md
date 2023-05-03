@@ -9,10 +9,10 @@ The same age groups are used for both age-standardised and age specific analysis
 
 ## Table of age-groups and weights
 
-| | |  | | | description 
+| | | | | | description 
 |--:|--:|--:| --:|--:|:--| 
 |0–49| 50–59| 60–69| 70–79| 80–89|Ⅰ. age classification|
-|(&nbsp; .12|   .17 &nbsp;)|  .27 |(&nbsp; .29|  .15 &nbsp;)|&nbsp;&nbsp;&nbsp;ICSS 1. Elderly. Most sites and summary groups.|
+|(&nbsp; .12|   .17 &nbsp;)|  .27 |(&nbsp; .29|  .15 &nbsp;)|&nbsp;&nbsp;&nbsp; ICSS 1. Elderly. Most sites and summary groups.|
 | .36 | (&nbsp; .19  | .22 &nbsp;) |(&nbsp; .16 | .07 &nbsp;) | &nbsp;&nbsp;&nbsp; ICSS 2. Little age dependency. Melanoma, cervix, brain, thyroid, soft tissue.| 
 |0–29 |30–39 |40–49 |50–69| 70–89|Ⅱ. age classification|
 |(&nbsp; .07 |  .13|   .16 &nbsp;) | .41|   .23 | &nbsp;&nbsp;&nbsp; ICSS 2. Little age dependency. Bone. 
