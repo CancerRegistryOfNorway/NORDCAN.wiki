@@ -13,29 +13,34 @@ The adjusted International Cancer Survival Standards (ICSS) used are described i
 WARNING:
 In Engholm et al (2010), "ICSS 1 Elderly" was named "ICSS 3 Elderly" and "ICSS 3 Young adults" named "ICSS 1 Young adults" in contrast to the original ICSS terms used in Corazziari et al (2004). In NORDCAN we use the naming from the original article: ICCS 1 Elderly (Standard 1), ICSS 2 Little age dependency (Standard 2) and ICSS 3 Young adults (Standard 3). 
 
-1. ICSS 1 Elderly
+For analysis of _five-year calendar periods_, age is grouped into five levels. Three five-level age classifications (Ⅰ–Ⅲ) 
+are used for different groups of cancer entities.
 
-    1. Most sites and summary groups: 0–49 (12), 50–59 (17), 60–69 (27), 70–79 (29), 80–89 (15)
+To provide estimates for smaller groups, analysis is also performed using _ten-year calendar periods_. Then, the age classifications and weights are collapsed from five to three levels. The grouping into three levels try to make the three level weights as equal as possible. In the table below parentheses are used to show which weights are grouped. 
 
-2. ICSS 2  Little age dependency  
+The same age groups are used for both age-standardised and age-specific analysis. For analyses using 10-year calendar periods the weights for the five-level age groups above were collapsed to three levels by: first combining the two youngest age-groups, second combining the two oldest age-groups.     
 
-    1. Bone: 0–29 (7), 30–39 (13), 40–49 (16), 50–69 (41), 70–89 (23)
-    2. Melanoma, cervix, brain, thyroid, soft tissue: 0–49 (36), 50–59 (19), 60–69 (22), 70–79 (16), 80–89 (7)
+## Table of age-groups and weights
 
-3. ICSS 3  Young adults: 
-    1. Testis, Hodgkin lymphoma: 0–29 (31), 30–39 (21), 40–49 (13), 50–69 (20), 70–89 (15)
-    2. Acute leukemia: 0–29 (31), 30–49 (34), 50–69 (20), 70–79 (10), 80–89 (5)
+| | | | | | description 
+|--:|--:|--:| --:|--:|:--| 
+|0–49|50–59|60–69|70–79|80–89|Ⅰ. age classification|
+|(&nbsp; .12| .17 &nbsp;)| .27 |(&nbsp; .29| .15 &nbsp;)|&nbsp;&nbsp;&nbsp; **ICSS 1. Elderly.**<br>&nbsp;&nbsp;&nbsp;&nbsp;Most sites and summary groups.|
+| .36 | (&nbsp; .19  | .22 &nbsp;) |(&nbsp; .16 | .07 &nbsp;) | &nbsp;&nbsp;&nbsp; **ICSS 2. Little age dependency.**<br>&nbsp;&nbsp;&nbsp;&nbsp;Melanoma, cervix, brain, thyroid, soft tissue.| 
+|0–29 |30–39 |40–49 |50–69| 70–89|Ⅱ. age classification|
+|(&nbsp; .07 |  .13|   .16 &nbsp;) | .41|   .23 | &nbsp;&nbsp;&nbsp; **ICSS 2. Little age dependency.**<br>&nbsp;&nbsp;&nbsp;&nbsp;Bone. 
+|.31  |(&nbsp; .21 |  .13 &nbsp;)| (&nbsp; .20| .15 &nbsp;) | &nbsp;&nbsp;&nbsp; **ICSS 3. Young adults.**<br>&nbsp;&nbsp;&nbsp;&nbsp;Testis, Hodgkin lymphoma.|
+|0–29 |30–49| 50–69| 70–79| 80–89| Ⅲ. age classification| 
+| .31 |   .34 |  (&nbsp; .20 |   .10 |   .05 &nbsp;) | &nbsp;&nbsp;&nbsp; **ICSS 3. Young adults.**<br>&nbsp;&nbsp;&nbsp;&nbsp;Acute lymphatic leukaemias (ALL).|
 
-For analyses using 10-year calendar periods the weights for the five-level age groups above were collapsed to three levels by: first combining the two youngest age-groups, second combining the two oldest age-groups.
-            
 ## Inclusion 
 
     1. Set of predefined groups of entities
-    2. Patients are included with first case of each entity group to be analysed
-    3. DCO cases are not included 
-    4. Patients 90 years or older are excluded
-    5. Groups are analysed if minimum 30 patients alive at start with minimum 3 in any one of age-groups used for weighting
-
+    1. Patients are included with first case of each entity group to be analysed
+    1. DCO cases are not included 
+    1. Patients 90 years or older are excluded
+    1. Age standardised estimtates: Groups are analysed if minimum 30 patients alive at start with minimum 3 in any one of age-groups used for weighting
+    1. Age specific estimtates: Groups are analysed if minimum 30 patients alive at start in any the age-group
 ## Definition of follow-up  
 
 ### Five-year calendar periods:
