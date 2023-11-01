@@ -39,8 +39,8 @@ The same age groups are used for both age-standardised and age-specific analysis
     2. Patients are included with first case of each entity group to be analysed
     3. DCO cases are not included 
     4. Patients 90 years or older are excluded
-    5 A. Age standardised estimtates: Groups are analysed if minimum 30 patients alive at start with minimum 3 in any one of age-groups used for weighting
-    5 B. Age specific estimtates: Groups are analysed if minimum 30 patients alive at start in the age-group
+    5 A. Age standardised estimates: Groups are analysed if minimum 30 patients alive at start with minimum 3 in any one of age-groups used for weighting
+    5 B. Age specific estimates: Groups are analysed if minimum 30 patients alive at start in the age-group
 
 ## Definition of follow-up  
 
