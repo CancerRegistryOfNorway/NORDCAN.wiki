@@ -37,3 +37,8 @@ First version to serve NORDCAN 2.0. Several updates on both entities and methods
 * Added age specific survival
 * Added age specific predictions
 * Added quality tables for incidence/mortality/prevalence
+
+## nordcan_9.3_1.4
+**Released:** April 29th, 2024
+
+* Changes to the calculation of prevalence. It now calculates prevalence by current age instead of prevalence by age at diagnosis. 
