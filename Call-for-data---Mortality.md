@@ -35,7 +35,7 @@ Deaths with missing information on region should be included in the country tota
 |             | ICD-6     | ICD-7     | ICD-8     | ICD-9     | ICD-10   | ICD-O-3        |
 |-------------|-----------|-----------|-----------|-----------|----------|----------------|
 |Denmark      | 1951-1957 | 1958-1968 | 1969-1993 |           | 1994 --> |                |
-|Faroe Islands|           |           |           |           |          |                |
+|Faroe Islands|           |           | 1991-1993 |           | 1994 --> |                |
 |Finland      |           |           | 1969-1988 | 1987-1995 | 1996 --> | 1953 --> (*)   |
 |Greenland    |           |           |           |           |          |                |
 |Iceland      |           | 1951-1970 | 1971-1980 | 1981-1995 | 1996 --> |                |
