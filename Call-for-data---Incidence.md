@@ -11,6 +11,7 @@ We recommend the following:
 * Cases where end_of_follow_up is before date_of_incidence and vit_sta = 3 should be excluded
 * Cases where date_of_incidence is before date_of_birth can happen if date of incidence is set to the 1st of the month. These can be corrected manually in the dataset before using them in the R-modules, or can be excluded
 * Cases with missing information on region should be included in the country total, that is: given the country code as regional code (see [Regions](https://github.com/CancerRegistryOfNorway/NORDCAN/wiki/Specification-Regions)). 
+* To use the old iarccrgtools-version, some morphologies need to be converted from ICD-O-3.2 to ICD-O-3.1. Please use this table for reference: [https://metadata.kreftregisteret.no/tables/view/20](https://metadata.kreftregisteret.no/tables/view/20) 
 
 ### File - type and name
 The prepared file needs to be in a format that can be read into R.  
