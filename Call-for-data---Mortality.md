@@ -1,6 +1,6 @@
 # Call for data - Mortality
 
-The call for data for mortality includes cancer-specific mortality - not all cause mortality. 
+The call for data for mortality includes cancer-specific mortality (ICD10 = C00-D48) - not all cause mortality. 
 
 ### File - type and name
 The prepared file needs to be in a format that can be read into R.  
