@@ -42,3 +42,8 @@ First version to serve NORDCAN 2.0. Several updates on both entities and methods
 **Released:** April 29th, 2024
 
 * Changes to the calculation of prevalence. It now calculates prevalence by current age instead of prevalence by age at diagnosis. 
+
+## nordcan_9.5_1.5
+**Released:** xxx, 2025
+
+* General updates to packages and script to keep it up-to-date 
