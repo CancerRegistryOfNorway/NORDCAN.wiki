@@ -34,9 +34,9 @@
 | **90**    | **Nordic countries**    |
 
 ## Previous regions
+### Old Finnish regions
 In 2023-01-01, Finland moved from arranging specialised health care in university hospital districts to the new collaborative areas . While these new areas overlap largely with the old areas, they are not fully comparable as some municipalities have switched their specialised health care area. The names of the areas have been updated in NORDCAN to use the names of the collaborative areas, e.g. the former Helsinki region is now Southern Finland
 
-### Old Finnish regions
 | **﻿Value** | **Description**        |
 |-------|---------------------|
 | **30**    | **Finland**             |
