@@ -34,6 +34,8 @@
 | **90**    | **Nordic countries**    |
 
 ### Previous regions
+| **﻿Value** | **Description**        |
+|-------|---------------------|
 | **30**    | **Finland**             |
 | 31    | Helsinki            |
 | 32    | Kuopio              |
