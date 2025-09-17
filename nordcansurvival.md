@@ -42,6 +42,9 @@ The same age groups are used for both age-standardised and age-specific analysis
     5 A. Age standardised estimates: Groups are analysed if minimum 30 patients alive at start with minimum 3 in any one of age-groups used for weighting
     5 B. Age specific estimates: Groups are analysed if minimum 30 patients alive at start in the age-group
 
+### Cut-off in age for survival
+The reason why estimates of net survival are restricted to individuals aged <90 years of age is due to net survival being a hypothetical measure; it is defined as survival in the situation where it is not possible to die from causes other than the cancer under study. In addition to their risk of dying from cancer, older individuals have a high probability of dying from other causes, leading to there being very few (if any) individuals still at risk with increasing follow-up time. Therefore, it can be argued that it is not informative to incorporate individuals with a very low probability of being alive into a long-term survival measure. From a technical perspective, when using the Pohar Perme estimator those individuals that do remain alive are weighted by the inverse of their probability of dying from other causes. This means that there are large weights associated with older individuals leading to estimates of net survival becoming unstable with wide confidence intervals. Removing older individuals reduces this problem  (Pohar Perme \textit{et al.} 2023).
+
 ## Definition of follow-up  
 
 ### Five-year calendar periods:
