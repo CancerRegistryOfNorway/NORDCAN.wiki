@@ -71,7 +71,7 @@ https://doi.org/10.1177%2F1536867X1501500111
 
 The age-standardisation method is described in the article
 
-Mark J. Rutherford, Paul W.Dickman, EnzoCoviello, Paul C.Lambert, 2020.
+Mark J. Rutherford, Paul W.Dickman, Enzo Coviello, Paul C. Lambert, 2020.
 Estimation of age-standardized net survival, even when age-specific data are sparse
 https://doi.org/10.1016/j.canep.2020.101745
 
