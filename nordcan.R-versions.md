@@ -49,7 +49,7 @@ First version to serve NORDCAN 2.0. Several updates on both entities and methods
 * General updates to packages and script to keep it up-to-date 
 
 ## nordcan_9.6_1.6
-**Released:** April 15th, 2026
+**Released:** April 24th, 2026
 
 * General updates to packages and script to keep it up-to-date 
 
